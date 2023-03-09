@@ -44,20 +44,27 @@
 # File / Item #
 
 ## Item for a single list in a site ##
-// Required parameters for the current report
-        internal string SiteUrl;
-        internal string ListName;
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Site URL | Required | X |
+| List Name | Required | X |
 
+&nbsp;
 
-### Item for all list in a site ###
-// Required parameters for the current report
-        internal string SiteUrl;
-        public bool IncludeSystemLists { get; set; } = false;
-        public bool IncludeResourceLists { get; set; } = false;
+## Item for all list in a site ##
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Site URL | Required | X |
+| Include System Lists | *Optional* | X |
+| Include Source Lists | *Optional* | X |
 
+&nbsp;
 
+&nbsp;
 
-## User ##
+# User #
 
 ### Set Admin for all Site Collections ###
-internal string SiteUrl;
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Site URL | Required | X |
