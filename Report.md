@@ -1,53 +1,49 @@
+# Site Collection and Subsite #
 
-### Optional Parameters for this Solution:
-- Include Site Collection Admins
-- Global or SharePotin Admin UPN *(Required if need to include the Site Collection Admins)*
-- Remove Admin after finish solution
-- Include OneDrive
-- Include Site Collections
-- Include only Ms365 Group connected Team Sites *(It cannot be combined if OneDrives are included)*
+## All site collections in the tenant ##
 
-## Site Collection and Subsite
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Include Site Collection Admins | *Optional* | This Description |
+| Global or SharePotin Admin UPN | *Optional* | Required if need to include the Site Collection Admins |
+| Remove Admin after finish solution | *Optional* | It will take the solution longer to run |
+| Include OneDrive | *Optional* | X |
+| Include Site Collections | *Optional* | X |
+| Include only Ms365 Group connected Team Sites | *Optional* | It cannot be combined if OneDrives are included |
 
-### All site collections in the tenant ##
+&nbsp;
 
-public class SiteCollAllReportParameters
-    {
-        public bool IncludeAdmins { get; set; } = false;
-        public string AdminUPN { get; set; } = "";
-        public bool RemoveAdmin { get; set; } = false;
-        public bool IncludePersonalSite { get; set; } = false;
-        public bool IncludeShareSite { get; set; } = true;
-        public bool GroupIdDefined { get; set; } = false;
-    }
-}
+&nbsp;
 
-## Document Library / Item List
+# Document Library / Item List #
 
-### all lists in a single site collections ###
+## all lists in a single site collections ##
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Site URL | Required | X |
+| Include System Lists | *Optional* | X |
+| Include Source Lists | *Optional* | X |
 
-internal string SiteUrl;
-        public bool IncludeSystemLists { get; set; } = false;
-        public bool IncludeResourceLists { get; set; } = false;
+&nbsp;
 
+## all lists in all site collections ##
+| Parameter | Type | Description|
+| :--- | :---: | --- |
+| Global or SharePotin Admin UPN | Required | X |
+| Remove Admin after finish solution | *Optional* | It will take the solution longer to run |
+| Include OneDrive | *Optional* | X |
+| Include Site Collections | *Optional* | X |
+| Include only Ms365 Group connected Team Sites | *Optional* | It cannot be combined if OneDrives are included |
+| Include System Lists | *Optional* | X |
+| Include Source Lists | *Optional* | X |
 
-### all lists in all site collections ###
+&nbsp;
 
-// Required parameters for the current report
-        internal string SiteAdminUPN;
-        // Optional parameters related to filter sites
-        public bool RemoveAdmin { get; set; } = false;
-        public bool IncludeShareSite { get; set; } = true;
-        public bool IncludePersonalSite { get; set; } = false;
-        public bool GroupIdDefined { get; set; } = false;
-        // Optional parameters to filter lists
-        public bool IncludeSystemLists { get; set; } = false;
-        public bool IncludeResourceLists { get; set; } = false;
+&nbsp;
 
+# File / Item #
 
-## File / Item ##
-
-### Item for a single list in a site ###
+## Item for a single list in a site ##
 // Required parameters for the current report
         internal string SiteUrl;
         internal string ListName;
