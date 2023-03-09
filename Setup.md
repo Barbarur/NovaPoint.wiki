@@ -13,9 +13,24 @@
    - At the Redirect URI, Select "Public client.native (mobile & desktop)" and write "http://localhost/" as URI.
 
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
-
-
-
+ 
+ 
+ 
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
 ## Provide permissions to the App ##
 
 1. Search for App registrations > New registration > Click on your App. *You should have been redirected already from the previous step though*
