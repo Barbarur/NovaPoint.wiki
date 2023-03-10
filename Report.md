@@ -1,15 +1,21 @@
 # Site Collection and Subsite #
 
 ## All site collections in the tenant ##
-
+### Parameters ###
 | Parameter | Type | Description|
 | :--- | :---: | --- |
-| Include Site Collection Admins | *Optional* | This Description |
-| Global or SharePotin Admin UPN | *Optional* | Required if need to include the Site Collection Admins |
-| Remove Admin after finish solution | *Optional* | It will take the solution longer to run |
-| Include OneDrive | *Optional* | X |
-| Include Site Collections | *Optional* | X |
-| Include only Ms365 Group connected Team Sites | *Optional* | It cannot be combined if OneDrives are included |
+| Include Site Collection Admins | *Optional* | Includes all Site Collection Administrators for each Site Collection on the report |
+| Global or SharePotin Admin UPN | *Optional* | *Required including Site Collection Admins to the report* <br> It should be the same account you logging when running this solution |
+| Remove Admin after finish solution | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
+| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
+| Include Site Collections | *Optional* | Includes all SharePoint Site Collections in the Tenant |
+| Include only Ms365 Group connected Team Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrives are included |
+
+&nbsp;
+
+### How this Solution works ###
+
+It connects to the SharePoint Admin Center and retrives all Site Collections in the Tenant and basic properties.
 
 &nbsp;
 
