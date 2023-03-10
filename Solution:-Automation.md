@@ -63,8 +63,6 @@ Gets all Document Libraries and Item Lists and all their Files and Items. For ea
 
 # User #
 
-### All Users in a Site ###
-
 ## Remove a user from all Site Collections ##
 
 ### Requirements ###
