@@ -18,24 +18,38 @@
  
 ## Provide permissions to the App ##
 
-1. Search for App registrations > Click on your App. *You should have been redirected already from the previous step though*
+1. Search for **App registrations** > Click on your App. *You should have been redirected already from the previous step though*
 
-2. On the left options click on API permissions
+2. On the left options click on **API permissions**.
 
-3. Add Permissions > SharePoint > Delegated permissions > Select *AllSites.FullControl* > Add permissions.
+3. Click on **Add Permissions** > *SharePoint > Delegated permissions > Select **AllSites.FullControl*** > **Add permissions**.
 
-4. Grant Admin consent for *Contoso*.
+4.  Click on **Grant Admin consent for *Contoso***.
 
 &nbsp; 
 
 ## App Settings ##
 
-1. SharePoint Domain: You can see it on your SharePoint Admin Center URL *https://<DOMAIN>-admin.sharepoint.com*
+1. SharePoint Domain: You can see it on your SharePoint Admin Center URL (i.e. *https://<DOMAIN>-admin.sharepoint.com*)
 
-2. Tenant ID: Can be found on your App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview > **Directory (tenant) ID**
+2. Tenant ID: Navigate to *App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
 
-3. Client ID: Can be found on your App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview > **Application (client) ID**
+3. Client ID: Navigate to *App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview* > **Application (client) ID**
 
 4. Save Access Token. This is optional. If you use it, remember to *Delete Cache* if you want to use a different account for using the app.
+
+&nbsp; 
+
+## Enable custom scripts App Settings ##
+
+1. Navigate to SharePoint **Admin Center** > **Settings**.
+
+2. At the bottom of the page you can find **Go to the classic settings page**.
+
+3. At the classic settings page scroll down until you find the section **Custom Script**.
+
+4. We recommend to select **Allow users to run custom script on personal sites** and **Allow users to run custom script on self-service created sites**.
+
+5. Click **OK** at the bottom of the page.
 
 &nbsp; 
