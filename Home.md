@@ -1,3 +1,3 @@
-## INDEX ##
+## Welcome to NovaPoint Documentation ##
 
-[Setup](https://github.com/Barbarur/NovaPoint/wiki/Setup)
+Please search through the index on the right panel to find the information you are looking for.
