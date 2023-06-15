@@ -1,4 +1,4 @@
-# Report of all Site Collections and Subsites
+# All Site Collections and Subsites
 
 **Solution Code**: *SiteAllReport*
 

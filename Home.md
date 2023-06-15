@@ -1,3 +1,3 @@
-## Welcome to NovaPoint Documentation ##
+**NovaPoint** is a collection of ready and easy to use *Solutions* aiming to help SharePoint Admins and Site Collections Admins to manage the SharePoint Online Sites in their Tenants. These *solutions* help with different activities on Admins scope that are not available from the user interface.
 
-Please search through the index on the right panel to find the information you are looking for.
+Regular users can also find some benefits using **NovaPoint** specially on the *report solutions* to have a better understanding of the overall structure and usage of their site. The final goal of this project is to streamline and improve the user experience when interacting with you data on SharePoint.

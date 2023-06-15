@@ -1,6 +1,4 @@
-
-
-# Document Library / Item List #
+# Document Library / Item List
 
 ## All Document Libraries / Item Lists of a Site ##
 
