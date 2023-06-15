@@ -1,6 +1,6 @@
-# Site Collection and Subsite #
+# Site Collection and Subsite
 
-## Set user Site Collection Admin property fo all Site Collections ##
+## Set user Site Collection Admin property for all Site Collections
 
 ### Parameters ###
 
