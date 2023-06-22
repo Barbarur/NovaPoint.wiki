@@ -1,4 +1,4 @@
-## Register the App on Azure AD ##
+## Register the App on Azure AD
 
 1. Sign in to the [Azure portal](https://portal.azure.com/).
 
@@ -9,38 +9,31 @@
 4. Fill the Register an application form:
    - Enter a display Name for your application.
    - Specify which accounts will be using this application. [It can be modified later if needed](https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-modify-supported-accounts)  
-     *This app has been tested using "Accounts in this organizations directory only" But shoul not be a problem to use other types.*
+     *This app has been tested using "Accounts in this organizations directory only" But should not be a problem to use other types.*
    - At the Redirect URI, Select "Public client.native (mobile & desktop)" and write "http://localhost/" as URI.
 
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
  
-&nbsp; 
+<br> 
  
-## Provide permissions to the App ##
+## Provide permissions to the App
 
 1. Search for **App registrations** > Click on your App. *You should have been redirected already from the previous step though*
 
 2. On the left options click on **API permissions**.
 
-3. Click on **Add Permissions** > *SharePoint > Delegated permissions > Select **AllSites.FullControl*** > **Add permissions**.
+1. Click on **Add Permissions** and add the below permissions:
+  - Microsoft Graph
+    -  *AllSites.FullControl*
+    -  *Directory.ReadWrite.All*
+  - SharePoint
+    -  *Group.ReadWrite.All*
 
 4.  Click on **Grant Admin consent for *Contoso***.
 
-&nbsp; 
+<br>
 
-## App Settings ##
-
-1. SharePoint Domain: You can see it on your SharePoint Admin Center URL (i.e. *https://<DOMAIN>-admin.sharepoint.com*)
-
-2. Tenant ID: Navigate to *App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
-
-3. Client ID: Navigate to *App Registration; Nagivate to Azure AD > App registrations > Click on your App > Overview* > **Application (client) ID**
-
-4. Save Access Token. This is optional. If you use it, remember to *Delete Cache* if you want to use a different account for using the app.
-
-&nbsp; 
-
-## Enable custom scripts App Settings ##
+## Enable custom scripts App Settings
 
 1. Navigate to SharePoint **Admin Center** > **Settings**.
 
@@ -52,4 +45,17 @@
 
 5. Click **OK** at the bottom of the page.
 
-&nbsp; 
+<br>
+
+## Application Setting 
+
+Open **NovaPoint** and click on the Settings button at the left navigation pane.
+
+1. SharePoint Domain: You can see it on your SharePoint Admin Center URL (i.e. *https://<DOMAIN>-admin.sharepoint.com*)
+
+2. Tenant ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
+
+3. Client ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Application (client) ID**
+
+4. Save Access Token. This is optional. If you use it, remember to *Delete Cache* if you want to use a different account for using the app.
+
