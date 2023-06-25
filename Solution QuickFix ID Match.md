@@ -10,13 +10,15 @@ Run the solution as *Global Admin* or *SharePoint Admin*.
 
 ## Parameters
 
-| Parameter | Type | Description|
-| :--- | :---: | --- |
-| Global or SharePoint Admin UPN | Required | Global Admin or SharePoint Admin UPN used to authenticate while running the solution. <br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
+| Parameter                          | Type | Description                                                                                                                                                                                |
+| :--------------------------------- | :---: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Affected User UPN                  | Required | UPN of the affected used by the ID Mismatch issue. |
+| Affected Site URL                  | Required | URL of the Site where the user has access issues due the ID Mismatch. |
+| Global or SharePoint Admin UPN     | Required | Global Admin or SharePoint Admin UPN used to authenticate while running the solution. <br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
 | Remove Admin after finish solution | *Optional* | Removing the above account as Site Collection Administrator after performing the changes on the site.<br> It will take the solution longer to run if selected. |
-| Affected User UPN | Required | UPN of the affected used by the ID Mismatch issue |
-| Affected Site URL | Required | URL of the Site where the user has access issues due the ID Mismatch |
-| Prevent this issue in all Sites | *Optional* | User ID will be reviewed in every Site Collection and removed if found a mismatch. |
+| Prevent this issue in all Sites    | *Optional* | User ID will be reviewed in every Site Collection and removed if found a mismatch. |
+| Run it as Report Mode Only         | *Optional* | The Solution will check if the user has ID Mismatch issue across the Sites in the Tenant. <br> But there won't be any changes on the Sites |
+| Site where user has **CORRECT** access | *Optional*\* | Required if choosing the option "Run it as Report Mode Only". <br> The solution will use the ID of the user on this site to cross check with the other Sites. |
 
 <br>
 
