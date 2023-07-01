@@ -1,4 +1,4 @@
-## All Files/Items in all Libraries/Lists of a Site
+# All Files/Items in all Libraries/Lists of a Site
 
 ## Requirements
 
