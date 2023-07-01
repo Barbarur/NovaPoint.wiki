@@ -14,8 +14,8 @@
 - [All Document Libraries / Item Lists of all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-document-libraries--item-lists-of-all-site-collections)
 
 **Files/Items Reports**
-- [All Files / Items in a Document Library / Item List of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-files--items-in-a-document-library--item-list-of-a-site)
-- [All Files / Items in all Document Libraries / Item Lists of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-files--items-in-all-document-libraries--item-lists-of-a-site)
+- [All Files/Items in a Library/List of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemAllListSingleSiteSingleReport)
+- [All Files/Items in all Libraries/Lists of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemAllListAllSiteSingleReport)
 
 **User Reports**
 - [All Users in a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-users-in-a-site)
