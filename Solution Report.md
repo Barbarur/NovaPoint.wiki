@@ -49,50 +49,6 @@ Adds the *Global or SharePoint Admin* as Site Collection Admin, connects to the 
 &nbsp;
 
 
-
-# File / Item #
-
-## All Files / Items in a Document Library / Item List of a Site ##
-
-### Requirements ###
-
-Run the solution using an acount with at least *view* permissions. It is recommended to use a Site Collection Admin account.
-
-### Parameters ###
-| Parameter | Type | Description|
-| :--- | :---: | --- |
-| Site Url | Required | Full url of the target site from where obtain the Libraries and List for the report |
-| List Name | Required | Name of the list from where the solution will get the Files / Items |
-
-### How this Solution works ###
-
-It connects to the target Site and gets all Files / Items from the target Document Library or Item List.
-
-&nbsp;
-
-## All Files / Items in all Document Libraries / Item Lists of a Site ##
-
-### Requirements ###
-
-Run the solution using an acount with at least *view* permissions. It is recommended to use a Site Collection Admin account.
-
-### Parameters ###
-| Parameter | Type | Description|
-| :--- | :---: | --- |
-| Site Url | Required | Full url of the target site from where obtain the Libraries and List for the report |
-| Include System Lists | *Optional* | Report will include [System Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#system-lists) |
-| Include Resource Lists | *Optional* | Report will include [Resource Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#resource-lists) |
-
-### How this Solution works ###
-
-It connects to the target Site and gets all Files / Items from all the Document Libraries or Item Lists at the target site.
-
-&nbsp;
-
-&nbsp;
-
-
-
 # User #
 
 ### All Users in a Site ###
