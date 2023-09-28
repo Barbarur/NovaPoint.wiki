@@ -24,10 +24,10 @@
 
 1. Click on **Add Permissions** and add the below permissions:
   - Microsoft Graph
-    -  *AllSites.FullControl*
     -  *Directory.ReadWrite.All*
+    - *Group.ReadWrite.All*
   - SharePoint
-    -  *Group.ReadWrite.All*
+    -  *AllSites.FullControl*
 
 4.  Click on **Grant Admin consent for *Contoso***.
 

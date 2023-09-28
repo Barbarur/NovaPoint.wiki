@@ -1,4 +1,8 @@
 
+## Hidden Lists
+
+Collection of lists visible on the site content, but not generally being part of the target information by users when running solutions.
+
 ## Resource Lists
 
 Collection of lists visible on the site content, but not generally being part of the target information by users when running solutions.
@@ -11,9 +15,7 @@ Users with access to the site. This does not include users who have only access 
 
 ## System Lists
 
-Collection of lists which are usually not visible from the Site Collection. Currently this collection includes:
-
-`{ "appdata", "appfiles", "Composed Looks", "Content type publishing error log", "Converted Forms", "List Template Gallery", "Maintenance Log Library", "Master Page Gallery", "Preservation Hold Library", "Project Policy Item List", "Solution Gallery", "TaxonomyHiddenList", "Theme Gallery", "User Information List", "Web Template Extensions", "Web Part Gallery" }`
+Collection of libraries and lists which are created and managed by the Site itself and recommended to no modify.
 
 ## Unique Permissions
 

@@ -1,8 +1,8 @@
-# All Site Collections and Subsites
+# Site Collections & Subsites report
 
 **Solution Code**: *SiteAllReport*
 
-### Requirements ###
+## Requirements
 
 Run the solution with and account with access to *SharePoint Admin Center*. Access to *Azure AD* would be needed if requesting Site Collection Admins or *Site Access*.
 
@@ -12,12 +12,12 @@ Run the solution with and account with access to *SharePoint Admin Center*. Acce
 
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
-| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
-| Include Site Collections | *Optional* | Includes all SharePoint Site Collections in the Tenant |
-| Include only MS365 Group connected Team Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included |
-| Global or SharePoint Admin UPN | *Optional*\* | ***Required if selecting any of the options below*** <br>Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
+| Admin UPN | Required | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
 | Remove Admin after finish solution | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
-| Include Site Collection Admins | *Optional* | Includes all Site Collection Administrators for each Site Collection on the report |
+| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
+| Include Sites | *Optional* | Includes all SharePoint Site Collections in the Tenant |
+| Only Teams Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included |
+| Include Site Admins | *Optional* | Includes all Site Collection Administrators for each Site Collection on the report |
 | Include Site Access | *Optional* | Includes user who has access to the site |
 | Include Subsites | *Optional* | Includes all subsites and their children
 

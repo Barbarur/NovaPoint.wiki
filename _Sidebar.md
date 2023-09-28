@@ -5,35 +5,36 @@
 
 ## Report
 
-**Sites Reports**
-- [All Site Collections and Subsites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteAllReport)
-- [Site Permissions for a Site Collection and its Subsites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionSiteAccessSiteAllReport)
+**Sites Collections and Subsites**
+- [Site Collections & Subsites report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteAllReport)
 
-**Libraries/Lists Reports**
-- [All Document Libraries / Item Lists of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-document-libraries--item-lists-of-a-site)
-- [All Document Libraries / Item Lists of all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-document-libraries--item-lists-of-all-site-collections)
+**Document Libraries and Item Lists**
+- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
 
-**Files/Items Reports**
-- [All Files/Items in a Library/List of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemAllListSingleSiteSingleReport)
-- [All Files/Items in all Libraries/Lists of a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemAllListAllSiteSingleReport)
+**Files and Items**
+- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
 
-**User Reports**
-- [All Users in a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report#all-users-in-a-site)
+**Users**
+- [Users in a single Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-UserAllSiteSingleReport)
+- [Permissions in a Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionAllSiteSingleReport)
 
 
 ## Automation
 
-**Sites Reports**
-- [Set user Site Collection Admin property for all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#set-user-site-collection-admin-property-for-all-site-collections)
+**Sites Collections and Subsites**
+- [Set user as Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#set-user-site-collection-admin-property-for-all-site-collections)
 
-**Files/Items Reports**
-- [Remove versions for all Files / Items in a Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-versions-for-all-files--items-in-a-site)
+**Document Libraries and Item Lists**
+- [Set versioning limit](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetVersioningLimitAuto)
 
-**User Reports**
-- [https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-a-user-from-all-site-collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-a-user-from-all-site-collections)
+**Files and Items**
+- [Remove file versions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveFileVersionAuto)
+
+**Users**
+- [Remove a user from all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-a-user-from-all-site-collections)
 
 
 ## Quick Fix
 
-**User Reports**
+**Users**
 - [Resolve user ID Mismatch](https://github.com/Barbarur/NovaPoint/wiki/Solution-QuickFix-ID-Match)
