@@ -1,7 +1,8 @@
 
 ## Hidden Lists
 
-Collection of lists visible on the site content, but not generally being part of the target information by users when running solutions.
+A hidden library is a library that does not appear in the site contents, the quick launch, or the tree view. A hidden library can still be accessed by its URL or by using SharePoint Designer. You can hide or unhide a library by using the library settings page or by using SharePoint Designer.
+
 
 ## Resource Lists
 
@@ -15,7 +16,8 @@ Users with access to the site. This does not include users who have only access 
 
 ## System Lists
 
-Collection of libraries and lists which are created and managed by the Site itself and recommended to no modify.
+A system list is a library that is created by SharePoint to store system files and settings, such as the Master Page Gallery, the Style Library, or the Site Assets Library. System libraries are usually hidden from the user interface and are not intended for user customization.
+[List.IsSystemList Property](https://learn.microsoft.com/en-us/dotnet/api/microsoft.sharepoint.client.list.issystemlist?view=sharepoint-csom)
 
 ## Unique Permissions
 

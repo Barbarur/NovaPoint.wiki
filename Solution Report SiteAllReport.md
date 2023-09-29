@@ -12,7 +12,7 @@ Run the solution with and account with access to *SharePoint Admin Center*. Acce
 
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
-| Admin UPN | Required | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
+| Admin UPN | **Required** | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
 | Remove Admin after finish solution | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
 | Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
 | Include Sites | *Optional* | Includes all SharePoint Site Collections in the Tenant |

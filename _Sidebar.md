@@ -9,10 +9,10 @@
 - [Site Collections & Subsites report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteAllReport)
 
 **Document Libraries and Item Lists**
-- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
+- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
 
 **Files and Items**
-- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
+- [Files and Items report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
 
 **Users**
 - [Users in a single Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-UserAllSiteSingleReport)
@@ -37,4 +37,4 @@
 ## Quick Fix
 
 **Users**
-- [Resolve user ID Mismatch](https://github.com/Barbarur/NovaPoint/wiki/Solution-QuickFix-ID-Match)
+- [Resolve user ID Mismatch](https://github.com/Barbarur/NovaPoint/wiki/Solution-QuickFix-IdMismatchTrouble)
