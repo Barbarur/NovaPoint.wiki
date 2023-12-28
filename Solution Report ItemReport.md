@@ -2,6 +2,28 @@
 
 **Solution Code**: *ItemReport*
 
+## Description
+
+This report will provide the below information for each Item and File:
+- SiteUrl
+- ListTitle
+- ListType
+- ItemID 
+- ItemName
+- ItemPath
+- ItemType
+- ItemCreated
+- ItemCreatedBy
+- ItemModified
+- ItemModifiedBy
+- ItemVersion
+- ItemVersionsCount
+- ItemSizeMb
+- ItemSizeTotalMB
+- Remarks
+
+<br>
+
 ## Requirements
 
 Run the solution with and account with access to *SharePoint Admin Center*.
@@ -10,27 +32,26 @@ Run the solution with and account with access to *SharePoint Admin Center*.
 
 ## Parameters
 
-| Parameter | Type | Description|
-| :--- | :---: | :--- |
-| Admin UPN | **Required** | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
-| Remove Admin | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
-| All Sites | **Required<br> Choice** | The solution will include all Sites as per filters below
-| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
-| Include Sites | *Optional* | Includes all SharePoint Site Collections in the Tenant |
-| Only Teams Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included |
-| Single Site | **Required<br> Choice** | Includes only one Site on the solution
-| Site URL | *Optional*\* | Site URL of the single site to include on the solution
-| Include Subsites | *Optional* | Includes all subsites and their children
-| All Libraries and Lists | **Required<br> Choice** | The Solution will include all Libraries and Lists as per filters below |
-| Include hidden lists | *Optional* | Includes the [Hidden Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#hidden-lists)
-| Include system lists | *Optional* | Includes the [System Lists](hhttps://github.com/Barbarur/NovaPoint/wiki/Definitions#system-lists)
-| Single library or list | **Required<br> Choice** | The _Solution_ will include a single library only
-| Library or List title | *Optional*\* | Name of the list to be identified by the solution.
-| All files and items | **Required<br> Choice** | The _Solution_ will include all the files in the libraries and items on the lists.
-| Relative path | **Required<br> Choice** | The _Solution_ will include only files matching the specific relative path below.
-| Relative URL | *Optional*\* | Relative URL pointing to the specific location where to limit the _Solution_.
 
-<br>
+| Parameter | Type |
+| :--- | :---: |
+| [Admin UPN](https://github.com/Barbarur/NovaPoint/wiki/Definitions#admin-upn) | **Required**
+| [Remove Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions#remove-admin) | *Optional*
+| [All Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-sites) | **Required<br> Choice**
+| [Include OneDrive](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-onedrive) | *Optional*
+| [Include Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-sites) | *Optional*
+| [Only Teams Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#only-teams-sites) | *Optional*
+| [Single Site](https://github.com/Barbarur/NovaPoint/wiki/Definitions#single-site) | **Required<br> Choice**
+| [Site URL](https://github.com/Barbarur/NovaPoint/wiki/Definitions#site-url) | *Required*\*
+| [Include Subsites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-subsites) | *Optional*
+| [All Libraries and Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-libraries-and-Lists) | **Required<br> Choice**
+| [Include hidden lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-hidden-lists) | *Optional*
+| [Include system lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-system-lists) | *Optional*
+| [Single library or list](https://github.com/Barbarur/NovaPoint/wiki/Definitions#single-library-or-list) | **Required<br> Choice**
+| [Library or List title](https://github.com/Barbarur/NovaPoint/wiki/Definitions#library-or-list-title) | *Requited*\*
+| [All files and items](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-files-and-items) | **Required<br> Choice**
+| [Specific location](https://github.com/Barbarur/NovaPoint/wiki/Definitions#specific-location) | **Required<br> Choice**
+| [File server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional*\*
 
 ## How this Solution works
 

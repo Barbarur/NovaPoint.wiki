@@ -6,8 +6,6 @@
 
 Run the solution with an account with *Site Collection Admin* role for the target site and has access to *Azure AD*.
 
-<br>
-
 ## Parameters
 
 | Parameter | Type | Description|

@@ -13,6 +13,10 @@
 
 **Files and Items**
 - [Files and Items report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
+- [OneDrive shortcuts](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ShortcutODReport)
+
+**Recycle bin**
+- [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RecycleBinReport)
 
 **Users**
 - [Users in a single Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-UserAllSiteSingleReport)
@@ -29,6 +33,10 @@
 
 **Files and Items**
 - [Remove file versions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveFileVersionAuto)
+
+**Recycle bin**
+- [Clear recycle bin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-ClearRecycleBinAuto)
+- [Restore recycle bin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RestoreRecycleBinAuto)
 
 **Users**
 - [Remove a user from all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-a-user-from-all-site-collections)

@@ -2,32 +2,46 @@
 
 **Solution Code**: *ListReport*
 
+## Description
+
+This report will provide the below information for each Item and File:
+- SiteURL
+- ListType
+- ListDefaultViewUrl
+- ListID
+- Created
+- LastModifiedDate
+- ItemCount
+- MajorVersioning
+- MajorVersionLimit
+- MinorVersioning
+- MinorVersionLimit
+- IRM_Emabled
+- Rquest_ForceCheckout
+- Remarks
+
 ## Requirements
 
 Run the solution with and account with access to *SharePoint Admin Center*.
 
-<br>
-
 ## Parameters
 
-| Parameter | Type | Description|
-| :--- | :---: | :--- |
-| Admin UPN | **Required** | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
-| Remove Admin after finish solution | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
-| All Sites | **Required<br> Choice** | The solution will include all Sites as per filters below
-| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
-| Include Sites | *Optional* | Includes all SharePoint Site Collections in the Tenant |
-| Only Teams Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included |
-| Single Site | **Required<br> Choice** | Includes only one Site on the solution
-| Site URL | *Optional*\* | Site URL of the single site to include on the solution
-| Include Subsites | *Optional* | Includes all subsites and their children
-| All Libraries and Lists | **Required<br> Choice** | The Solution will include all Libraries and Lists as per filters below |
-| Include hidden lists | *Optional* | Includes the [Hidden Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#hidden-lists)
-| Include system lists | *Optional* | Includes the [System Lists](hhttps://github.com/Barbarur/NovaPoint/wiki/Definitions#system-lists)
-| Single library or list | **Required<br> Choice** | The _Solution_ will include a single library only
-| Library or List title | *Optional*\* | Name of the list to be identified by the solution
-
-<br>
+| Parameter | Type |
+| :--- | :---: |
+| [Admin UPN](https://github.com/Barbarur/NovaPoint/wiki/Definitions#admin-upn) | **Required**
+| [Remove Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions#remove-admin) | *Optional*
+| [All Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-sites) | **Required<br> Choice**
+| [Include OneDrive](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-onedrive) | *Optional*
+| [Include Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-sites) | *Optional*
+| [Only Teams Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#only-teams-sites) | *Optional*
+| [Single Site](https://github.com/Barbarur/NovaPoint/wiki/Definitions#single-site) | **Required<br> Choice**
+| [Site URL](https://github.com/Barbarur/NovaPoint/wiki/Definitions#site-url) | *Required*\*
+| [Include Subsites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-subsites) | *Optional*
+| [All Libraries and Lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-libraries-and-Lists) | **Required<br> Choice**
+| [Include hidden lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-hidden-lists) | *Optional*
+| [Include system lists](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-system-lists) | *Optional*
+| [Single library or list](https://github.com/Barbarur/NovaPoint/wiki/Definitions#single-library-or-list) | **Required<br> Choice**
+| [Library or List title](https://github.com/Barbarur/NovaPoint/wiki/Definitions#library-or-list-title) | *Requited*\*
 
 ## How this Solution works
 

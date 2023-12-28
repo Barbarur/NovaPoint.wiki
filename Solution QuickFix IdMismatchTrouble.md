@@ -6,8 +6,6 @@
 
 Run the solution as *Global Admin* or *SharePoint Admin*.
 
-<br>
-
 ## Parameters
 
 | Parameter                          | Type | Description                                                                                                                                                                                |

@@ -2,26 +2,40 @@
 
 **Solution Code**: *SiteAllReport*
 
+## Description
+
+- Title
+- SiteUrl
+- GroupId
+- Tempalte
+- StorageQuotaGB
+- StorageUsedGB
+- storageWarningPercentageLevelGB
+- IsHubSite
+- LastContentModifiedDate
+- LockState
+- AccessType
+- AccountType
+- User
+- PermissionsLevel
+- Remarks
+
 ## Requirements
 
 Run the solution with and account with access to *SharePoint Admin Center*. Access to *Azure AD* would be needed if requesting Site Collection Admins or *Site Access*.
 
-<br>
-
 ## Parameters
 
-| Parameter | Type | Description|
-| :--- | :---: | :--- |
-| Admin UPN | **Required** | Global Admin or SharePoint Admin UPN used to authenticate while running the solution.<br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
-| Remove Admin after finish solution | *Optional* | It removes the above user UPN as Site Collection Administrator from each site collection |
-| Include OneDrive | *Optional* | Includes all OneDrive Sites in the Tenant |
-| Include Sites | *Optional* | Includes all SharePoint Site Collections in the Tenant |
-| Only Teams Sites | *Optional* | It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included |
-| Include Site Admins | *Optional* | Includes all Site Collection Administrators for each Site Collection on the report |
-| Include Site Access | *Optional* | Includes user who has access to the site |
-| Include Subsites | *Optional* | Includes all subsites and their children
-
-<br>
+| Parameter | Type |
+| :--- | :---: |
+| [Admin UPN](https://github.com/Barbarur/NovaPoint/wiki/Definitions#admin-upn) | **Required**
+| [Remove Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions#remove-admin) | *Optional*
+| [Include OneDrive](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-onedrive) | *Optional*
+| [Include Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-sites) | *Optional*
+| [Only Teams Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#only-teams-sites) | *Optional*
+| [Include Subsites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-subsites) | *Optional*
+| [Include Site Admins](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-site-admins) | *Optional*
+| [Include Site Access](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-site-access) | *Optional*
 
 ## How this Solution works
 

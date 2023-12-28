@@ -6,15 +6,11 @@
 
 Run the solution with an account with *Site Collection Admin* role for the target.
 
-<br>
-
 ## Parameters
 
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
 | Site URL | Required | Site URL of the single site to include on the solution
-
-<br>
 
 ## How this Solution works
 
