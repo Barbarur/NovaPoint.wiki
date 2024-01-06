@@ -1,6 +1,6 @@
 # Site Collections & Subsites report
 
-**Solution Code**: *SiteAllReport*
+**Solution Code**: *SiteReport*
 
 ## Description
 
@@ -11,18 +11,13 @@
 - StorageQuotaGB
 - StorageUsedGB
 - storageWarningPercentageLevelGB
-- IsHubSite
 - LastContentModifiedDate
 - LockState
-- AccessType
-- AccountType
-- User
-- PermissionsLevel
 - Remarks
 
 ## Requirements
 
-Run the solution with and account with access to *SharePoint Admin Center*. Access to *Azure AD* would be needed if requesting Site Collection Admins or *Site Access*.
+SharePoint Admin Role
 
 ## Parameters
 

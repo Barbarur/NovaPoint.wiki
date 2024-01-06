@@ -6,7 +6,7 @@
 ## Report
 
 **Sites Collections and Subsites**
-- [Site Collections & Subsites report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteAllReport)
+- [Site Collections & Subsites report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteReport)
 
 **Document Libraries and Item Lists**
 - [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
@@ -26,7 +26,7 @@
 ## Automation
 
 **Sites Collections and Subsites**
-- [Set user as Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#set-user-site-collection-admin-property-for-all-site-collections)
+- [Add or Remove user as Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetSiteCollectionAdminAuto)
 
 **Document Libraries and Item Lists**
 - [Set versioning limit](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetVersioningLimitAuto)
@@ -39,7 +39,7 @@
 - [Restore recycle bin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RestoreRecycleBinAuto)
 
 **Users**
-- [Remove a user from all Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation#remove-a-user-from-all-site-collections)
+- [Remove user from Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveSiteUserAuto)
 
 
 ## Quick Fix
