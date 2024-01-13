@@ -21,16 +21,7 @@ SharePoint Admin Role
 
 ## Parameters
 
-| Parameter | Type |
-| :--- | :---: |
-| [Admin UPN](https://github.com/Barbarur/NovaPoint/wiki/Definitions#admin-upn) | **Required**
-| [Remove Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions#remove-admin) | *Optional*
-| [Include OneDrive](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-onedrive) | *Optional*
-| [Include Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-sites) | *Optional*
-| [Only Teams Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#only-teams-sites) | *Optional*
-| [Include Subsites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-subsites) | *Optional*
-| [Include Site Admins](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-site-admins) | *Optional*
-| [Include Site Access](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-site-access) | *Optional*
+- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
 
 ## How this Solution works
 
