@@ -51,7 +51,7 @@
 
 Open **NovaPoint** and click on the Settings button at the left navigation pane.
 
-1. SharePoint Domain: You can see it on your SharePoint Admin Center URL (i.e. *https://<DOMAIN>-admin.sharepoint.com*)
+1. SharePoint Domain: You can see it on your *SharePoint Admin Center*, if the URL is *https://MyCompany-admin.sharepoint.com*, then you will add here ***MyCompany***.
 
 2. Tenant ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
 

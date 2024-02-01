@@ -19,8 +19,7 @@
 - [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RecycleBinReport)
 
 **Users**
-- [Users in a single Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-UserAllSiteSingleReport)
-- [Permissions in a Site report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionAllSiteSingleReport)
+- [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport)
 
 
 ## Automation
