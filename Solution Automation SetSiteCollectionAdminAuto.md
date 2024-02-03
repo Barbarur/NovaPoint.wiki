@@ -4,20 +4,17 @@
 
 ## Requirements
 
-SharePoint Admin Role.
+Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 
-| Parameter | Type |
-| :--- | :--: |
-| [Admin UPN](https://github.com/Barbarur/NovaPoint/wiki/Definitions#admin-upn) | **Required** |
-| [Remove Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions#remove-admin) | *Optional* |
-| [All Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#all-sites) | **Required<br> Choice** |
-| [Include OneDrive](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-onedrive) | *Optional* |
-| [Include Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#include-sites) | *Optional* |
-| [Only Teams Sites](https://github.com/Barbarur/NovaPoint/wiki/Definitions#only-teams-sites) | *Optional* |
-| [Single Site](https://github.com/Barbarur/NovaPoint/wiki/Definitions#single-site) | **Required<br> Choice** |
-| [Site URL](https://github.com/Barbarur/NovaPoint/wiki/Definitions#site-url) | *Required*\* |
+##### Target user account
+| Parameter | Type | Definition |
+| :--- | :--: | :--- |
+| User UPN | **Required** | User UPN from which you want to modify the Site Collection Admin access. |
+| Add as Admin | **Required<br> Choice** | Target user will be added as Site Collection Admin of the selected sites. |
+| Remove as Admin | **Required<br> Choice** | Target user will be removed as Site Collection Admin of the selected sites. |
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
 
 
 ## How this Solution works

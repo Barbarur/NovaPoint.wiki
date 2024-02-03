@@ -8,9 +8,10 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 
-- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-- [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-recycle-bin-items-filter)
+##### [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-recycle-bin-items-filter)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+
 
 ## How this Solution works
 

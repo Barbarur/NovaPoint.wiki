@@ -8,14 +8,8 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 
-- [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
-- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-- [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
-- [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
 
-## Actions
-
+##### Actions
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
 | Delete all versions | **Required<br> Choice**  | Delete all the versions except the current active one. Versions are deleted completely and not sent to the recycle bin.
@@ -23,6 +17,12 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | Number of versions to keep | *Optional*\* | Any older version above will be remove.
 | Recycle | *Optional*\* | Removed versions will be sent to the recycle bin, if no selected they will be completely deleted.
 | Recycle | *Optional*\* | Deleted versions **won't** be sent to the recycle bin.
+##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
+##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
+
 
 ## How this Solution works
 

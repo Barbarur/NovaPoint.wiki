@@ -26,12 +26,9 @@ Additionally if selected *Include Site Admins*:
 
 | Colum Title | Description |
 | ---- | ---- |
-| LocationType | Identify if the location is a Site, a List or an Item. |
-| LocationName | Name of the Site, List or Item. |
-| LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location. |
 | AccessType | Identify if the user or group has direct access or through a SharePoint Group. |
 | AccountType | Identifies if it is a user or a group. |
-| Users | User UPN or list of users' UPN is the access if through a group. |
+| Users | User UPN or list of users' UPN if the access is through a Security group. |
 | PermissionsLevels | Permission level that the users have. |
 | Remarks | Any additional information for extended clarification or errors. |
 

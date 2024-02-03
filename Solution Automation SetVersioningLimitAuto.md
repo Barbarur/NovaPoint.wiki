@@ -8,17 +8,16 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 
-- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-- [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
-
-## Actions
-
+##### Actions
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
 | Library major versioning limit | **Required** | Number of major versioning limit to set for the Document Libraries.
 | Library major versioning limit | **Required** | Number of draft versioning limit to set for the Document Libraries.
 | Library major versioning limit | **Required** | Number of major versioning limit to set for the Item Lists.
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
+
 
 ## How this Solution works
 
