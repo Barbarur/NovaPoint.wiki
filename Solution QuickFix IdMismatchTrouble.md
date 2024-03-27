@@ -2,26 +2,30 @@
 
 **Solution Code**: *IdMismatchTrouble*
 
+## Description
+
+It resolves the the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/main/kb/ID%20Mismatch%20the%20most%20common%20Site%20Access%20Issue.md) issue for a specific affected user.
+
 ## Requirements
 
-Run the solution as *Global Admin* or *SharePoint Admin*.
+Run the solution as *Global Admin* or *SharePoint Admin* role.
 
 ## Parameters
 
-| Parameter                          | Type | Description                                                                                                                                                                                |
-| :--- | :---: | :--- |
-| Affected User UPN | **Required** | UPN of the affected used by the ID Mismatch issue. |
-| Affected Site URL | **Required** | URL of the Site where the user has access issues due the ID Mismatch. |
-| Global or SharePoint Admin UPN | **Required** | Global Admin or SharePoint Admin UPN used to authenticate while running the solution. <br> It will be added as Site Collection Administrator in order to perform the changes on each Site. |
-| Remove Admin after finish solution | *Optional* | Removing the above account as Site Collection Administrator after performing the changes on the site.<br> It will take the solution longer to run if selected. |
-| Prevent this issue in all Sites | *Optional* | User ID will be reviewed in every Site Collection and removed if found a mismatch. |
-| Report Mode | *Optional* | The Solution will check if the user has ID Mismatch issue across the Sites in the Tenant. <br> But there won't be any changes on the Sites |
-| Site where user has **CORRECT** access | *Optional*\* | Required if choosing the option "Run it as Report Mode Only". <br> The solution will use the ID of the user on this site to cross check with the other Sites. |
-
-<br>
+##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
+##### Affected user
+| Parameter | Type | Description |
+| :--- | :--: | :--- |
+| User UPN | **Required** | UPN of the used affected by the ID Mismatch issue. |
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
 
 ## How this Solution works
 
-1. *Global/SharePoint Admin* will be added as Site Collection Administrator of the *affected site URL*.
-2. Affected user is removed as Site Collection Admin and from the user list of the affected Site, and *Global/SharePoint Admin* will be removed if the option is selected.
-3. If *Prevent this issue in all Sites* the user will be registered on the *affected site URL* in order to get the correct user ID. Then iterate through all Site Collections, adding *Global/SharePoint Admin* as Site Collection Admin and removing the user from each site where the ID doesn't match. Finally removing the *Global/SharePoint Admin* as Site Collection Admin if the option is selected.
+1. Collects the affected user SID number from SharePoint Admin Center.
+2. Collects the required Sites.
+3. Add account as Site Collection Admin.
+4. Check if the target user is registered on the site.
+5. If target user is found on the site compares the SID number.
+6. If SID number doesn't match, the target user is removed from the site.
+7. Records the changes performed in a CSV file.
