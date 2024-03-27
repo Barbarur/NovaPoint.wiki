@@ -6,11 +6,11 @@
 
 3. Search for App registrations > New registration.
 
-4. Fill the Register an application form:
+4. Fill the ***Register an application*** form:
    - Enter a display Name for your application.
    - Specify which accounts will be using this application. [It can be modified later if needed](https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-modify-supported-accounts)  
-     *This app has been tested using "Accounts in this organizations directory only" But should not be a problem to use other types.*
-   - At the Redirect URI, Select "Public client.native (mobile & desktop)" and write "http://localhost/" as URI.
+     *This app has been tested using "Accounts in this organizations directory only".*
+   - Select *Public client.native (mobile & desktop)* and write "http://localhost/" as URI.
 
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
  
@@ -24,10 +24,10 @@
 
 1. Click on **Add Permissions** and add the below permissions:
   - Microsoft Graph
-    -  *Directory.ReadWrite.All*
+    - *Directory.ReadWrite.All*
     - *Group.ReadWrite.All*
   - SharePoint
-    -  *AllSites.FullControl*
+    - *AllSites.FullControl*
 
 4.  Click on **Grant Admin consent for *Contoso***.
 
@@ -51,9 +51,7 @@
 
 Open **NovaPoint** and click on the Settings button at the left navigation pane.
 
-1. SharePoint Domain: You can see it on your *SharePoint Admin Center*, if the URL is *https://MyCompany-admin.sharepoint.com*, then you will add here ***MyCompany***.
-
-2. Tenant ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
+1. Tenant ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
 
 3. Client ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Application (client) ID**
 
