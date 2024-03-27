@@ -1,4 +1,4 @@
-# Remove file versions
+# Check in files
 
 **Solution Code**: *CheckInFileAuto*
 
