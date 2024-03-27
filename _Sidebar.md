@@ -14,6 +14,7 @@
 **Files and Items**
 - [Files and Items report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
 - [OneDrive shortcuts](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ShortcutODReport)
+- [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PHLItemReport)
 
 **Recycle bin**
 - [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RecycleBinReport)
@@ -32,6 +33,8 @@
 
 **Files and Items**
 - [Remove file versions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveFileVersionAuto)
+- [Restore files from Preservation Hold Library](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RestorePHLItemAuto)
+- [Delete files from Preservation Hold Library](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemovePHLItemAuto)
 
 **Recycle bin**
 - [Clear recycle bin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-ClearRecycleBinAuto)
