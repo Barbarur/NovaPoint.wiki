@@ -76,6 +76,7 @@ The Solution won't make any changes on the target location but a report will be 
 
 ## Server relative URL
 Based on the server address and always begins with a forward slash. It specifies a complete path from top-level website to file name. For example, */sites/Site_Name/ Lists/List_Title/AllItems.aspx*.
+[Learn more](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/absolute-and-relative-urls).
 
 ## Site Access
 Users with access to the site. This does not include users who have only access to specific locations in the Site. Those users are identified in the Unique Permissions section.
