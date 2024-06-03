@@ -12,8 +12,10 @@
      *This app has been tested using "Accounts in this organizations directory only".*
    - Select *Public client.native (mobile & desktop)* and write "http://localhost/" as URI.
 
+![AppRegister](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/AppRegister.png)
+
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
- 
+
 <br> 
  
 ## Provide permissions to the App
@@ -31,6 +33,8 @@
 
 4.  Click on **Grant Admin consent for *Contoso***.
 
+![AppAPIPermissions](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/AppAPIPermissions.png)
+
 <br>
 
 ## Enable custom scripts App Settings
@@ -44,6 +48,8 @@
 4. We recommend to select **Allow users to run custom script on personal sites** and **Allow users to run custom script on self-service created sites**.
 
 5. Click **OK** at the bottom of the page.
+
+![EnableCustomScripts](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/EnableCustomScripts.png)
 
 <br>
 
