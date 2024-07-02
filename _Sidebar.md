@@ -1,6 +1,8 @@
 ## Get Started
 - [Setup](https://github.com/Barbarur/NovaPoint/wiki/Setup)
 - [Definitions](https://github.com/Barbarur/NovaPoint/wiki/Definitions)
+- [Solution files](https://github.com/Barbarur/NovaPoint/wiki/Start-Solution-outputs)
+- [Funding](https://buymeacoffee.com/novapoint)
 
 
 ## Report
@@ -27,6 +29,7 @@
 
 **Sites Collections and Subsites**
 - [Add or Remove user as Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetSiteCollectionAdminAuto)
+- [Delete Site Collections and Subsites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveSiteAuto)
 
 **Document Libraries and Item Lists**
 - [Set versioning limit](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetVersioningLimitAuto)
