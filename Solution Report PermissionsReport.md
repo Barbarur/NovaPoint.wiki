@@ -6,16 +6,16 @@
 
 This report will provide the below information:
 
-| Colum Title | Description |
-| ---- | ---- |
-| LocationType | Identify if the location is a Site, a List or an Item. |
-| LocationName | Name of the Site, List or Item. |
-| LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location.  |
-| AccessType | Identify if the user or group has direct access or through a SharePoint Group. |
-| AccountType | Identifies if it is a user or a group. |
-| Users | User UPN or list of users' UPN if the access is through a Security group. |
-| PermissionsLevels | Permission level that the users have. |
-| Remarks | Any additional information for extended clarification or errors. |
+| Colum Title | Description
+| ---- | --- |
+| LocationType | Identify if the location is a Site, a List or an Item.
+| LocationName | Name of the Site, List or Item.
+| LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location.
+| AccessType | Defines if the users have "Direct access" or through a "SharePoint Group".
+| AccountType | Defines if the account is a User or a Security Group.
+| Users | List of users with access.
+| PermissionsLevels | Permission level that the users have.
+| Remarks | Any additional information for extended clarification or errors.
 
 ## Requirements
 
@@ -37,7 +37,6 @@ Run the solution with and account with at least *SharePoint Admin* role and *Azu
 ##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
 ##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
 
-
 ## How this Solution works
 
 1. Collects the required Sites.
@@ -45,7 +44,6 @@ Run the solution with and account with at least *SharePoint Admin* role and *Azu
 3. Iterates through each site collecting the permissions per location as defined on the parameters permissions filter.
 4. Connects to Azure AD to collect users inside Security groups.
 5. Records the information for each action in a CSV file.
-
 
 ## Notes
 

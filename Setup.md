@@ -1,6 +1,6 @@
-## Register the App on Azure AD
+## Register the App on Entra ID
 
-1. Sign in to the [Azure portal](https://portal.azure.com/).
+1. Sign in to the [Entra ID](https://entra.microsoft.com/).
 
 2. If you have access to multiple tenants, use the Directories + subscriptions filter  in the top menu to switch to the tenant in which you want to register the application.
 
@@ -26,10 +26,12 @@
 
 1. Click on **Add Permissions** and add the below permissions:
   - Microsoft Graph
-    - *Directory.ReadWrite.All*
-    - *Group.ReadWrite.All*
+    - Delegated
+      - *Directory.ReadWrite.All*
+      - *Group.ReadWrite.All*
   - SharePoint
-    - *AllSites.FullControl*
+    - Delegated
+      - *AllSites.FullControl*
 
 4.  Click on **Grant Admin consent for *Contoso***.
 
@@ -53,13 +55,21 @@
 
 <br>
 
-## Application Setting 
+## Install NovaPoint
 
-Open **NovaPoint** and click on the Settings button at the left navigation pane.
+[Download](https://github.com/Barbarur/NovaPoint/releases) the installer (NovaPointSetup.msi) of the latest version of **NovaPoint**.
 
-1. Tenant ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Directory (tenant) ID**
+Once **NovaPoint** is installed, open it and click on Settings at the left navigation pane and fill up the app information that you just registered in Entra ID.
 
-3. Client ID: Navigate to *App Registration; Navigate to Azure AD > App registrations > Click on your App > Overview* > **Application (client) ID**
+| Setting       | Where to find this value
+| :------------ | :--- |
+| Tenant ID | *Entra ID > Applications > App Registration > Click on your App > Overview* > **Directory (tenant) ID**
+| Client ID | *Entra ID > Applications > App Registration > Click on your App > Overview* > **Application (client) ID**
 
-4. Save Access Token. This is optional. If you use it, remember to *Delete Cache* if you want to use a different account for using the app.
+*Save Access Token*. This is optional. If unselected, the app will ask you to authenticate each time you run a *Solution*. In case it is selected and you want to change the account used, remember to *Delete Cache*. The credentials will be purged and you can authenticate again with the new account.
 
+## Run a Solution
+
+Open **NovaPoint** and on the left navigation pane you can access the different group of solutions available. Once you select which solution you want to run, you will need to fill up the solution form with the information required and select the desired options to run the *Solution*.
+
+At the top-right of each solution form, you can see the button *Learn More* which will redirect you to the documentation of that specific *Solution*.
