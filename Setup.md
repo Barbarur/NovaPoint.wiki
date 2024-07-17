@@ -29,6 +29,7 @@
     - Delegated
       - *Directory.ReadWrite.All*
       - *Group.ReadWrite.All*
+      - *User.Read*
   - SharePoint
     - Delegated
       - *AllSites.FullControl*
@@ -57,9 +58,9 @@
 
 ## Install NovaPoint
 
-[Download](https://github.com/Barbarur/NovaPoint/releases) the installer (NovaPointSetup.msi) of the latest version of **NovaPoint**.
+[Download](https://github.com/Barbarur/NovaPoint/releases/latest) the installer file (*NovaPointSetup.msi*) of the latest version of **NovaPoint**.
 
-Once **NovaPoint** is installed, open it and click on Settings at the left navigation pane and fill up the app information that you just registered in Entra ID.
+Once **NovaPoint** is installed, open it, navigate to the Settings page and fill up the app information that you just registered in Entra ID.
 
 | Setting       | Where to find this value
 | :------------ | :--- |

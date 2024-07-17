@@ -1,7 +1,6 @@
 
-The account used to sign in when running the script will be added as Site Collection Admin to each of the sites where the solution run.
+The Solution **requires** the account to be Site Collection Admin.
 
-You can choose what the solution should do when the solution finishes:
-1. Keep the account as Site Collection Admin.
-2. Remove account as Site Collection Admin.
+You can choose to let the Solution adding your account as Site Collection Admin, or select *No* if your account is already admin of the site.
 
+Similarly choose to let the solution removing your account as Site Collection Admin or skip the acount and your account will remain as admin of the site.
