@@ -35,6 +35,7 @@
 - [Set versioning limit](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetVersioningLimitAuto)
 
 **Files and Items**
+- [Copy library files across sites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-copyfilesauto)
 - [Check In files ](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-CheckInFileAuto)
 - [Remove file versions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveFileVersionAuto)
 - [Restore files from Preservation Hold Library](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RestorePHLItemAuto)
