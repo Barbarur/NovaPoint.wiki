@@ -16,5 +16,9 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 1. Collects the required Sites.
 2. Add account as Site Collection Admin.
-4. Collects recycle bin items.
-5. Records the information for each action in a CSV file.
+3. Collects recycle bin items.
+4. Records the information for each action in a CSV file.
+
+<br>
+
+[![RecycleBinReport 0.8.1](https://img.youtube.com/vi/LxCGtlWtHwI/hqdefault.jpg)](https://youtu.be/LxCGtlWtHwI),

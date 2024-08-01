@@ -19,7 +19,7 @@
 - [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PHLItemReport)
 
 **Recycle bin**
-- [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RecycleBinReport)
+- [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-RecycleBinReport)
 
 **Users**
 - [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport)

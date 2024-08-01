@@ -28,3 +28,7 @@ Run the solution with and account with access to *SharePoint Admin Center*.
 1. Collects the required **Sites**.
 2. Collects the required **Items/Files** inside the recycle bin.
 3. **Records** the information for each Item/File in a **CSV** file.
+
+<br>
+
+[![ShortcutODReport 0.8.1](https://img.youtube.com/vi/8XJe-ea7BG0/hqdefault.jpg)](https://youtu.be/8XJe-ea7BG0)
