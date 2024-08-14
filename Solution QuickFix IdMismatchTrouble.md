@@ -29,3 +29,7 @@ Run the solution as *Global Admin* or *SharePoint Admin* role.
 5. If target user is found on the site compares the SID number.
 6. If SID number doesn't match, the target user is removed from the site.
 7. Records the changes performed in a CSV file.
+
+<br>
+
+[![IdMismatchTrouble 0.8.1](https://img.youtube.com/vi/7--7LQJ-lNY/hqdefault.jpg)](https://youtu.be/7--7LQJ-lNY)

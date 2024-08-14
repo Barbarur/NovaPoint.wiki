@@ -50,3 +50,7 @@ Run the solution with and account with at least *SharePoint Admin* role and *Azu
 The system groups ***Everyone*** and ***Everyone except external users*** are added automatically in every SharePoint Site and OneDrive at the creation during its creation, even though they don't have any permissions. Therefore running the Solution for ***Site user list only*** and selecting ***System Group*** won't bring any meaningful result as the report will bring all Sites in your tenant.
 
 If you want to know the access of ***System Group*** you need to select at least ***Site Permissions***.
+
+<br>
+
+[![PermissionsReport 0.8.1](https://img.youtube.com/vi/05J6HkqaDM0/hqdefault.jpg)](https://youtu.be/05J6HkqaDM0)

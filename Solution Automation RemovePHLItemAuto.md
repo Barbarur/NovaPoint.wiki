@@ -1,4 +1,4 @@
-# Files and Items report
+# Delete files from the Preservation Hold Library
 
 **Solution Code**: *RemovePHLItemAuto*
 

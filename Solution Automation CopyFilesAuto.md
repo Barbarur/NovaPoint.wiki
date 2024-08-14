@@ -51,3 +51,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
 This solution only covers simple copy of the files at the moment. Only metadata that exists in the source and destiantion library will be copied.
 
 In the future, it is planned this solution can also move files,  including version history, manage metadata and content types.
+
+<br>
+
+[![RecycleBinReport 0.8.1](https://img.youtube.com/vi/fayMXYCfNCo/hqdefault.jpg)](https://youtu.be/fayMXYCfNCo)

@@ -1,4 +1,4 @@
-# Empty items the recycle bin
+# Ckear the recycle bin
 
 **Solution Code**: *SetSiteCollectionAdminAuto*
 
