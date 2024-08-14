@@ -47,7 +47,7 @@
 
 **Users**
 - [Remove user from Site](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveSiteUserAuto)
-
+- [Remove Sharing links](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveSharingLinksAuto)
 
 ## Quick Fix
 
