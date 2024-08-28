@@ -23,6 +23,7 @@
 
 **Users**
 - [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport)
+- - [Sharing Links](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SharingLinksReport)
 
 
 ## Automation

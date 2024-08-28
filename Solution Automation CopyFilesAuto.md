@@ -44,7 +44,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
     - Checks the file doesn't exists in target location.
     - Recreates the folder structure if missed.
     - Copy the file to the target location.
-12. Add account as Site Collection Admin for source site.
+12. Removes account as Site Collection Admin for source site.
 
 ## Limitations
 
