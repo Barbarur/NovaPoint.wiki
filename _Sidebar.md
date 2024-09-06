@@ -23,7 +23,7 @@
 
 **Users**
 - [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport)
-- - [Sharing Links](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SharingLinksReport)
+- [Sharing Links](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SharingLinksReport)
 
 
 ## Automation
@@ -36,7 +36,7 @@
 - [Set versioning limit](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-SetVersioningLimitAuto)
 
 **Files and Items**
-- [Copy library files across sites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-copyfilesauto)
+- [Copy or Duplicate files across sites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-CopyDuplicateFileAuto)
 - [Check In files ](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-CheckInFileAuto)
 - [Remove file versions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RemoveFileVersionAuto)
 - [Restore files from Preservation Hold Library](https://github.com/Barbarur/NovaPoint/wiki/Solution-Automation-RestorePHLItemAuto)

@@ -20,7 +20,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
 ## How this Solution works
 
 1. Collects the required Sites.
-2. If the Solution requires to include Site Collection Admins or Subsites, it will add account as Site Collection Admin.
+2. Add account as Site collection admin if required.
 3. Iterates through each site collecting the SharePoint links per site.
-4. Removes account as Site Collection Admin if required.
+4. Remove account as Site collection admin if required
 5. Records the information for each action in a CSV file.
