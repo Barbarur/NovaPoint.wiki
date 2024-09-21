@@ -16,28 +16,6 @@
 
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 
-<br> 
- 
-## Provide permissions to the App
-
-1. Search for **App registrations** > Click on your App. *You should have been redirected already from the previous step though*
-
-2. On the left options click on **API permissions**.
-
-1. Click on **Add Permissions** and add the below permissions:
-  - Microsoft Graph
-    - Delegated
-      - *Directory.ReadWrite.All*
-      - *Group.ReadWrite.All*
-      - *User.Read*
-  - SharePoint
-    - Delegated
-      - *AllSites.FullControl*
-
-4.  Click on **Grant Admin consent for *Contoso***.
-
-![AppAPIPermissions](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/AppAPIPermissions.png)
-
 <br>
 
 ## Enable custom scripts App Settings
