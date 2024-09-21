@@ -16,21 +16,27 @@
 
 [More information regarding app registration](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 
-<br>
+<br> 
+ 
+## Provide permissions to the App
 
-## Enable custom scripts App Settings
+1. Search for **App registrations** > Click on your App. *You should have been redirected already from the previous step though*
 
-1. Navigate to SharePoint **Admin Center** > **Settings**.
+2. On the left options click on **API permissions**.
 
-2. At the bottom of the page you can find **Go to the classic settings page**.
+1. Click on **Add Permissions** and add the below permissions:
+  - Microsoft Graph
+    - Delegated
+      - *Directory.ReadWrite.All*
+      - *Group.ReadWrite.All*
+      - *User.Read*
+  - SharePoint
+    - Delegated
+      - *AllSites.FullControl*
 
-3. At the classic settings page scroll down until you find the section **Custom Script**.
+4.  Click on **Grant Admin consent for *Contoso***.
 
-4. We recommend to select **Allow users to run custom script on personal sites** and **Allow users to run custom script on self-service created sites**.
-
-5. Click **OK** at the bottom of the page.
-
-![EnableCustomScripts](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/EnableCustomScripts.png)
+![AppAPIPermissions](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/AppAPIPermissions.png)
 
 <br>
 
