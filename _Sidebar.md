@@ -22,6 +22,7 @@
 - [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-RecycleBinReport)
 
 **Users**
+- [Site memberships](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-MembershipReport)
 - [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport)
 - [Sharing Links](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SharingLinksReport)
 
