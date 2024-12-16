@@ -8,13 +8,14 @@
 ## Report
 
 **Sites Collections and Subsites**
-- [Site Collections & Subsites report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteReport)
+- [Site Collections & Subsites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteReport)
+- [Orphan sites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-OrphanSiteReport)
 
 **Document Libraries and Item Lists**
-- [Libraries and Lists report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
+- [Libraries and Lists](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
 
 **Files and Items**
-- [Files and Items report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
+- [Files and Items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
 - [OneDrive shortcuts](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ShortcutODReport)
 - [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PHLItemReport)
 
