@@ -9,6 +9,7 @@ This report will look on the Primary Admin for each site and will consider orpha
 - Primary admin is a group and group is empty.
 - Unable to identify primary admin.
 
+If you need to a report with all Site Collection Admins or additional details, have a look at [Site memberships](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-MembershipReport) and [User permissions](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PermissionsReport) reports.
 
 ## Requirements
 
