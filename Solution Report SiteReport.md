@@ -6,33 +6,43 @@
 
 This report will provide the below information:
 
-| Column Title                  | Site Collection<br>Standard | Site Collection<br>Detailed | Subsite |
-| :---------------------------- | :-------------------------: | :-------------------------: | :-----: |
-| Title                         |              x              |              x              |    x    |
-| SiteUrl                       |              x              |              x              |    x    |
-| GroupID                       |              x              |              x              |    x    |
-| SiteTemplate                  |              x              |              x              |    x    |
-| IsSubsite                     |              x              |              x              |    x    |
-| StorageQuotaGB                |              x              |              x              |         |
-| StorageUsedGB                 |              x              |              x              |         |
-| StorageWarningPercentageLevel |              x              |              x              |         |
-| LastContentModifiedDate       |              x              |              x              |    x    |
-| LockState                     |              x              |              x              |         |
-| IsHubSite                     |                             |              x              |         |
-| HubSiteId                     |                             |              x              |         |
-| Remarks                       |              x              |              x              |    x    |
+| Column Title                  | Site Collection<br>Basic | Subsite Basic | Optional |
+| :---------------------------- | :----------------------: | :-----------: | :------: |
+| SiteTitle                     |            x             |       x       |          |
+| SiteUrl                       |            x             |       x       |          |
+| GroupID                       |            x             |       x       |          |
+| SiteTemplate                  |            x             |       x       |          |
+| IsSubsite                     |            x             |       x       |          |
+| ConnectedtoTeams              |                          |               |          |
+| TeamsChannel                  |                          |               |          |
+| StorageQuotaGB                |            x             |               |          |
+| StorageUsedGB                 |            x             |               |          |
+| StorageWarningPercentageLevel |            x             |               |          |
+| LastContentModifiedDate       |            x             |       x       |          |
+| LockState                     |            x             |               |          |
+| IsHubSite                     |                          |               |    x     |
+| HubSiteId                     |                          |               |    x     |
+| ParentHubSiteId               |                          |               |    x     |
+| Classification                |                          |               |    x     |
+| SharingLinks                  |                          |               |    x     |
+| Privacy                       |                          |               |    x     |
+| Remarks                       |            x             |       x       |    x     |
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role. It would require *Azure AD* role if Site Collection Admins is also requested.
+- *SharePoint Admin* role.
 
 ## Parameters
 
-##### Report type
-| Parameter          |          Type           | Definition                                                                                   |
-| :----------------- | :---------------------: | :------------------------------------------------------------------------------------------- |
-| Standard           | **Required<br> Choice** | Base level of properties per site.                                                           |
-| Detailed           | **Required<br> Choice** | Additional properties for each site will be added, but the Solution will take longer to run. |
+##### Site Details filter
+
+| Parameter              |          Type           | Definition                                                                                          |
+| :--------------------- | :---------------------: | :-------------------------------------------------------------------------------------------------- |
+| Basic report           | **Required<br> Choice** | Base properties per site.                                                                           |
+| Include Hub details    |       *Optional*        | Request the report to include the information about Hub association for the site collections.       |
+| Include Classification |       *Optional*        | Request the report to include the Site Classification.                                              |
+| Include Sharing Links  |       *Optional*        | Request the report to include the number of Sharing Links on the site.                              |
+| Include Privacy        |       *Optional*        | Request the report to include the Privacy settings of the MS365 group connected to the Teams sites. |
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
 
