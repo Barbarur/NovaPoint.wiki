@@ -28,12 +28,6 @@ Site asset files that are not used by any of the existing pages will be added on
 | Column Title   | Description                                                                         |
 | -------------- | ----------------------------------------------------------------------------------- |
 | SiteUrl        | URL of the site where the page and site asset file is located.                      |
-| PageTitle      | Title of the page where the site asset file is used.                                |
-| PageUrl        | URL of the page where the site asset file is used.                                  |
-| PageCreated    | Time in UTC of the creation time of the page where the site asset file is used.     |
-| PageCreatedBy  | Email of the user who created the page where the site asset file is used.           |
-| PageModified   | Time in UTC of the last modification of the page where the site asset file is used. |
-| PageModifiedBy | Email of the user who last modified the page where the site asset file is used.     |
 | SiteAssetTitle | Title of the site asset file used on the page.                                      |
 | SiteAssetId    | ID of the site asset file used on the page.                                         |
 | SiteAssetUrl   | URL of the site asset file used on the page.                                        |
