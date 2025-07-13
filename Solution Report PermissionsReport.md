@@ -12,6 +12,7 @@ This report will provide the below information:
 | LocationName | Name of the Site, List or Item.
 | LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location.
 | AccessType | Defines if the users have "Direct access" or through a "SharePoint Group".
+| GroupId | Id of the SharePoint Group if Access type is a "SharePoint Group"
 | AccountType | Defines if the account is a User or a Security Group.
 | Users | List of users with access.
 | PermissionsLevels | Permission level that the users have.
