@@ -23,8 +23,12 @@ This report will provide the below information:
 | Remarks | Remarks during the creation of the report
 
 ## Requirements
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | User.Read <br> Group.Read.All | Group.Read.All
+| RBAC | Group Administrator* | NA
 
-- *Group Administrator* role.
+*Global Reader or another admin role that could read Entra ID groups.*
 
 ## Parameters
 
