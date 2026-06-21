@@ -1,5 +1,5 @@
 ## Get Started
-- [Setup](https://github.com/Barbarur/NovaPoint/wiki/Setup)
+- [Setup](https://github.com/Barbarur/NovaPoint/wiki/Start-Setup)
 - [Definitions](https://github.com/Barbarur/NovaPoint/wiki/Definitions)
 - [Solution files](https://github.com/Barbarur/NovaPoint/wiki/Start-Solution-outputs)
 - [Funding](https://buymeacoffee.com/novapoint)
@@ -24,6 +24,7 @@
 **Sites Collections and Subsites**
 - [Site Collections & Subsites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SiteReport)
 - [Orphan sites](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-OrphanSiteReport)
+- [Public and Private Site Collections](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PrivacySiteReport)
 
 **Document Libraries and Item Lists**
 - [Libraries and Lists](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ListReport)
@@ -32,6 +33,7 @@
 - [Files and Items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ItemReport)
 - [OneDrive shortcuts](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-ShortcutODReport)
 - [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PHLItemReport)
+- [Page assets](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-PageAssetsReport)
 
 **Recycle bin**
 - [Recycle bin items](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-RecycleBinReport)
