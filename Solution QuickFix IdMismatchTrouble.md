@@ -26,8 +26,8 @@ It resolves the the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/mai
 | Parameter | Type | Description |
 | :--- | :--: | :--- |
 | User UPN | **Required** | UPN of the used affected by the ID Mismatch issue. |
-#### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-#### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+#### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+#### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 ## How this Solution works
 

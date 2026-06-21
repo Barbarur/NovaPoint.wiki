@@ -15,13 +15,13 @@ Run the solution with and account with at least *SharePoint Admin* role.
 ## Parameters
 
 ##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### Source location
 | Parameter                                                                                               |     Type     | Description                                                                                                    |
 | :------------------------------------------------------------------------------------------------------ | :----------: | :------------------------------------------------------------------------------------------------------------- |
 | Site Url                                                                                                | **Required** | Site where the sourcefiles are located.                                                                        |
 | Document Library Title                                                                                  | **Required** | Document library where the sourcefiles are located.                                                            |
-| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter) |  *Optional*  | Selects which source files will be copied. It could be all files in the document library or only some of them. |
+| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) |  *Optional*  | Selects which source files will be copied. It could be all files in the document library or only some of them. |
 ##### Destination location
 | Parameter | Type | Description |
 | :--- | :--: | :--- |

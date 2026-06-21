@@ -20,10 +20,10 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | Minor version | **Required<br> Choice** | Check in file as a minor version.  |
 | Discard check out | **Required<br> Choice** | it will discard any changes made on the file and revert to the latest version. |
 | Check in comment | *Optional* | Comment to be recorded on the checked in version. |
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
-##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
+##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters)
 
 
 ## How this Solution works

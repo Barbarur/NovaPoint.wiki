@@ -26,7 +26,7 @@ The *Solution* will apply only on files which size is greater than the specified
 ## File Size below
 The *Solution* will apply only on files which size is smaller than the specified size.
 
-## [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
+## [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters)
 
 ## First Stage
 *Solution* will take effect on the first stage of the recycle bin.
@@ -53,7 +53,7 @@ Includes all Site Collection Administrators for each Site Collection on the repo
 ## Include Subsites
 Includes all subsites and their children
 
-## [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
+## [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
 
 ## Library or List title
 Name of the list to be identified by the solution
@@ -64,9 +64,9 @@ It only includes SharePoint Team Site collections connected to a MS365 Group <br
 ## Original Location
 The *Solution* will apply only on files from recycle bin deleted which original location match with the [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) added. Leave it blank if no need to use this filter.
 
-## [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Preservation-Hold-Library)
+## [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOPreservationHoldLibraryParameters)
 
-## [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-recycle-bin-items-filter)
+## [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPORecycleBinItemParameters)
 
 ## Remove Admin
 It removes the target user as as Site Collection Administrator from the site collection.
@@ -89,9 +89,9 @@ Based on the server address and always begins with a forward slash. It specifies
 ## Site Access
 Users with access to the site. This does not include users who have only access to specific locations in the Site. Those users are identified in the Unique Permissions section.
 
-## [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+## [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 
-## [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+## [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 ## Single library or list
 The _Solution_ will include a single library only
@@ -115,4 +115,4 @@ A system list is a library that is created by SharePoint to store system files a
 ## Unique Permissions
 Locations in the Site which have stopped inheriting permissions from the parent location, they have their own permissions. Users with access to this location might nor have access to the Site.
 
-## [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Users-and-Groups)
+## [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOSiteUserParameters)

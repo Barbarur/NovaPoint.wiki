@@ -38,12 +38,12 @@ properties. Owner and member-count details are optional (see *Parameters*).
 
 ## Parameters
 
-##### [Directory Group filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Directory-Groups)
+##### [Directory Group filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-DirectoryGroupParameters)
 
 ## How this Solution works
 
 1. Retrieves all groups in the tenant.
-2. Filters them by the [Directory Group filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Directory-Groups)
+2. Filters them by the [Directory Group filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-DirectoryGroupParameters)
    (creation date range and group types).
 3. For each matching group, optionally retrieves its owners and/or total member count, depending on the selected parameters.
 4. Records one row per group.

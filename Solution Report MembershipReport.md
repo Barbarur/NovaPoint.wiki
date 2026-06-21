@@ -12,8 +12,8 @@ Run the solution with and account with at least *SharePoint Admin* and *Azure AD
 
 ## Parameters
 
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 
 
 ## How this Solution works

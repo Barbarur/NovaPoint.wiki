@@ -26,9 +26,9 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 
-- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-- [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
+- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+- [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
 
 ## How this Solution works
 

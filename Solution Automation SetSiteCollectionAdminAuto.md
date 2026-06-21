@@ -14,7 +14,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | User UPN | **Required** | User UPN from which you want to modify the Site Collection Admin access. |
 | Add as Admin | **Required<br> Choice** | Target user will be added as Site Collection Admin of the selected sites. |
 | Remove as Admin | **Required<br> Choice** | Target user will be removed as Site Collection Admin of the selected sites. |
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 
 ## How this Solution works

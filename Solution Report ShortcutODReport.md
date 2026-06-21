@@ -20,8 +20,8 @@ Run the solution with and account with access to *SharePoint Admin Center*.
 
 ## Parameters
 
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-- [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
+- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+- [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters)
 
 ## How this Solution works
 

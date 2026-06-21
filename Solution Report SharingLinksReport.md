@@ -34,9 +34,9 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | :---------------- | :--------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Breakdown invites | *Optional* | The report will include a individual line for each user inside of the Sharing link, including who invited the user and when.<br>If not selected, the report will only include all the users with permissions on a link combined on a single row. |
 
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 
 ## How this Solution works

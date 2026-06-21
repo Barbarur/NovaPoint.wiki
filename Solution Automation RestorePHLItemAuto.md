@@ -19,9 +19,9 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | Original location | **Required<br> Choice** | Files will be restored on their original location. Folders will be created if needed. |
 | Target location | **Required<br> Choice** | If needed the restoration to take place on a specific folder instead of the original location. |
 | Number of versions to keep | *Optional*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored.. |
-##### [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Preservation-Hold-Library)
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOPreservationHoldLibraryParameters)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 ## How this Solution works
 

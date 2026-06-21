@@ -17,7 +17,7 @@ Run the solution with and account with at least *SharePoint Admin* and *Azure AD
 
 ## Parameters
 
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 ## How this Solution works
 

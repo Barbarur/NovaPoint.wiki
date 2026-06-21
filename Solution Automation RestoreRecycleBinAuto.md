@@ -8,13 +8,13 @@ Run the solution with and account with access to *SharePoint Admin Center*.
 
 ## Parameters
 
-##### [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-recycle-bin-items-filter)
+##### [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPORecycleBinItemParameters)
 ##### Actions when conflict
 | Parameter | Type | Description|
 | :--- | :---: | :--- |
 | Do nothing | **Required<br> Choice** | The File/Folder will be left on the recycle bin.
 | Rename original | **Required<br> Choice** | The File/Folder on the original location will be renamed and try to restore again the file/folder from the recycle bin.
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 
 
 ## How this Solution works

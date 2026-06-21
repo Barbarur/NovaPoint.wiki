@@ -1,3 +1,4 @@
+# Parameters Site Collection Admin
 
 > [!IMPORTANT]
 > The options selected here will be ignored when using an **App-only** type.

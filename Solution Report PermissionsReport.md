@@ -32,11 +32,11 @@ Run the solution with and account with at least *SharePoint Admin* role and *Azu
 | Site Collection Admin | *Optional* | List of users and groups that are Site Collection Admins |
 | Site Permissions | *Optional* | List of users and groups that have access to the Site and their permissions levels. |
 | Unique permissions | *Optional* | List of users, groups and shared links that have access to some part of the Site, due the list/library/folder/file/item having unique permissions. |
-##### [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Definitions-Users-and-Groups)
-##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-collection-admin)
-##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-site-filter)
-##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-library-and-list-filter)
-##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Definitions-files-and-items-filter)
+##### [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOSiteUserParameters)
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
+##### [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters)
 
 ## How this Solution works
 
