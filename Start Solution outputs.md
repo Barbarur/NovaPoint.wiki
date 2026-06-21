@@ -1,4 +1,8 @@
-Each solution produces 2 files *_logs.txt* and *_report.csv*
+# Solution Outputs
+
+Each solution produces 2 files *_logs.txt* and *_report.csv*.
+
+Some solutions might generate additional files. In that case, it would be noted on the solution documentation.
 
 ## Logs File
 
@@ -12,5 +16,5 @@ It contains the information of the major activities performed by the solution. T
 - Open Excel and create new blank workbook.
 - Click on the tab *Data* and select *Get Data > From File > From Text/CSV*.
 - Select the .csv files report.
-- At the File Origin drop-down select the encoding you need/prefer (i.e UTF-8)
+- At the File Origin drop-down select the encoding you need/prefer (i.e. UTF-8)
 - Click on Load.

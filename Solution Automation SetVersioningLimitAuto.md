@@ -4,7 +4,7 @@
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -35,7 +35,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | List title              |    *Required*\*     | Title of the single list to apply the changes.                               |
 | Manual                  | **Required choice** | Set count limits on the number of major versions.                            |
 | Disable Versions        | **Required choice** | List won't keep any number of versions.                                      |
-| Major version limit     |    *Required*\*     | Number of major versioning to keep.<br>*Required  if choosing Manual Limit.* |
+| Major version limit     |    *Required*\*     | Number of major versioning to keep.<br>*Required if choosing Manual Limit.* |
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 ##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)

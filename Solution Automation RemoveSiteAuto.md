@@ -9,7 +9,7 @@ Subsites will be hard deleted from the Site collection.
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 

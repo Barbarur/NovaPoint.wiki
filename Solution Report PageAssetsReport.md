@@ -4,8 +4,8 @@
 
 ## Description
 The folder *Site Pages* in the Library ***Site Assets*** usually includes the files, mainly images, uploaded directly to a page. Files are inside a separate folder per page.
-Unfortunately the folders name is the original name of the page, which in many time is a generic alphanumeric name given by SharePoint to the page until the user give a title to the page. Therefore it's difficult to map which folder belongs to which page.
-If the page is deleted, the folders is not deleted, leaving behind unused files on the site.
+Unfortunately the folder name is the original name of the page, which many times is a generic alphanumeric name given by SharePoint to the page until the user gives a title to the page. Therefore it's difficult to map which folder belongs to which page.
+If the page is deleted, the folder is not deleted, leaving behind unused files on the site.
 ##### PageAssetsReport
 Files that are currently used on existing pages will be added to this report. Information Included on this report:
 
@@ -23,7 +23,7 @@ Files that are currently used on existing pages will be added to this report. In
 | SiteAssetUrl   | URL of the site asset file used on the page.                                        |
 | Remarks        | Additional information                                                              |
 ##### UnusedAssetsReport
-Site asset files that are not used by any of the existing pages will be added on this repot. Information Included on this report:
+Site asset files that are not used by any of the existing pages will be added on this report. Information Included on this report:
 
 | Column Title   | Description                                                                         |
 | -------------- | ----------------------------------------------------------------------------------- |

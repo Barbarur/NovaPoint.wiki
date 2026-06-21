@@ -8,7 +8,7 @@ Check-in or discard check-out of all checked out files on the target locations.
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 

@@ -57,4 +57,4 @@ This report will provide the below information:
 
 ## Notes
 
-Due the nature of this Solution to give overall review of Tenant sites, when requesting a report for a single site, it only accepts Site Collections URLs as inputs. This differs from other solutions where including a Subsite URL is accepted.
+Due to the nature of this Solution to give an overall review of Tenant sites, when requesting a report for a single site, it only accepts Site Collections URLs as inputs. This differs from other solutions where including a Subsite URL is accepted.

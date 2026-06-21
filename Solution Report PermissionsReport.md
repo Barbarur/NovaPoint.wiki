@@ -6,7 +6,7 @@
 
 This report will provide the below information:
 
-| Colum Title | Description
+| Column Title | Description
 | ---- | --- |
 | LocationType | Identify if the location is a Site, a List or an Item.
 | LocationName | Name of the Site, List or Item.
@@ -20,7 +20,7 @@ This report will provide the below information:
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role and *Azure AD* role.
+Run the solution with an account with at least *SharePoint Admin* role and *Azure AD* role.
 
 ## Parameters
 
@@ -31,7 +31,7 @@ Run the solution with and account with at least *SharePoint Admin* role and *Azu
 | Detailed report | **Required<br> Choice** | Report will include the permissions for the users on each of the locations selected below. |
 | Site Collection Admin | *Optional* | List of users and groups that are Site Collection Admins |
 | Site Permissions | *Optional* | List of users and groups that have access to the Site and their permissions levels. |
-| Unique permissions | *Optional* | List of users, groups and shared links that have access to some part of the Site, due the list/library/folder/file/item having unique permissions. |
+| Unique permissions | *Optional* | List of users, groups and shared links that have access to some part of the Site, due to the list/library/folder/file/item having unique permissions. |
 ##### [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOSiteUserParameters)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)

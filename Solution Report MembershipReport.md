@@ -8,7 +8,7 @@ This report will provide the list of users inside each of the Membership groups 
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* and *Azure AD* role.
+Run the solution with an account with at least *SharePoint Admin* and *Azure AD* role.
 
 ## Parameters
 

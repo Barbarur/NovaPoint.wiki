@@ -59,7 +59,7 @@ Includes all subsites and their children
 Name of the list to be identified by the solution
 
 ## Only Teams Sites
-It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive are included
+It only includes SharePoint Team Site collections connected to a MS365 Group <br> It cannot be combined if OneDrive is included
 
 ## Original Location
 The *Solution* will apply only on files from recycle bin deleted which original location match with the [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) added. Leave it blank if no need to use this filter.
@@ -69,7 +69,7 @@ The *Solution* will apply only on files from recycle bin deleted which original 
 ## [Recycle bin items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPORecycleBinItemParameters)
 
 ## Remove Admin
-It removes the target user as as Site Collection Administrator from the site collection.
+It removes the target user as Site Collection Administrator from the site collection.
 
 ## Resource Lists
 Collection of lists visible on the site content, but not generally being part of the target information by users when running solutions.
@@ -77,7 +77,7 @@ Collection of lists visible on the site content, but not generally being part of
 `{ "Form Templates", "Site Assets", "Site Pages", "Style Library" }`
 
 ## Report Mode
-The Solution won't make any changes on the target location but a report will be created with the changes that would had performed.
+The Solution won't make any changes on the target location but a report will be created with the changes that would have been performed.
 
 ## Second Stage
 *Solution* will take effect on the second stage of the recycle bin.
@@ -113,6 +113,6 @@ A system list is a library that is created by SharePoint to store system files a
 [List.IsSystemList Property](https://learn.microsoft.com/en-us/dotnet/api/microsoft.sharepoint.client.list.issystemlist?view=sharepoint-csom)
 
 ## Unique Permissions
-Locations in the Site which have stopped inheriting permissions from the parent location, they have their own permissions. Users with access to this location might nor have access to the Site.
+Locations in the Site which have stopped inheriting permissions from the parent location, they have their own permissions. Users with access to this location might not have access to the Site.
 
 ## [Users and groups](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOSiteUserParameters)

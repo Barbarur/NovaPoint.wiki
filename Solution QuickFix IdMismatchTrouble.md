@@ -4,11 +4,11 @@
 
 ## Description
 
-It resolves the the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/main/kb/ID%20Mismatch%20the%20most%20common%20Site%20Access%20Issue.md) issue for a specific affected user.
+It resolves the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/main/kb/ID%20Mismatch%20the%20most%20common%20Site%20Access%20Issue.md) issue for a specific affected user.
 
 ## Requirements
 > [!WARNING]
-> This solution is limited to Delegated permissions. Due SharePoint API limitations to handle users' information.
+> This solution is limited to Delegated permissions. Due to SharePoint API limitations to handle users' information.
 
 | API | Delegated | Application |
 | :--- | :--: | :--- |
@@ -17,7 +17,7 @@ It resolves the the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/mai
 | RBAC | SharePoint Admin | NA
 
 > [!IMPORTANT]
-> If you are not Site Collection of all Sites, the solution will complete without issues, but the report might be incomplete.
+> If you are not Site Collection Admin of all Sites, the solution will complete without issues, but the report might be incomplete.
 
 ## Parameters
 
@@ -25,7 +25,7 @@ It resolves the the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/mai
 #### Affected user
 | Parameter | Type | Description |
 | :--- | :--: | :--- |
-| User UPN | **Required** | UPN of the used affected by the ID Mismatch issue. |
+| User UPN | **Required** | UPN of the user affected by the ID Mismatch issue. |
 #### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 #### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 

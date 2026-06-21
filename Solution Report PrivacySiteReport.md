@@ -24,7 +24,7 @@ This report will collect all teams sites connected to a Microsoft 365 and return
 
 ## How this Solution works
 
-1. Collects all Teams Site connected to a MS365 Group.
-2. Check the Group ID and gets the MS365 group information from Entra ID.
+1. Collects all Teams Sites connected to a MS365 Group.
+2. Checks the Group ID and gets the MS365 group information from Entra ID.
 3. Reads the Privacy parameter of the MS365 group.
 4. Records the information for each action in a CSV file.

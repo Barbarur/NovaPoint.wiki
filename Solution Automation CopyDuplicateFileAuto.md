@@ -8,7 +8,7 @@ Copy or duplicate files between libraries within the same site or different site
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -54,5 +54,5 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 This solution covers copy and duplication of the files at the moment. Only custom metadata that exists in the source and destination library will be copied.
 
-In the future, it is planned  to include the full recreation of a Document library.
+In the future, it is planned to include the full recreation of a Document library.
 

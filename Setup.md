@@ -21,7 +21,7 @@
 ## Provide permissions to the App
 
 > [!NOTE]
-> These permissions should work for all the solutions. Because they might be excesive for some. You can check the minimal permissions required for each solution on its own documentation.
+> These permissions should work for all the solutions. Because they might be excessive for some. You can check the minimal permissions required for each solution on its own documentation.
 
 1. Search for **App registrations** > Click on your App. *You should have been redirected already from the previous step though*
 

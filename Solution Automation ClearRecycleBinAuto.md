@@ -4,7 +4,7 @@
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 

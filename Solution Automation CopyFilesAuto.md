@@ -10,7 +10,7 @@ Copy files between libraries within the same site or different sites.
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -19,15 +19,15 @@ Run the solution with and account with at least *SharePoint Admin* role.
 ##### Source location
 | Parameter                                                                                               |     Type     | Description                                                                                                    |
 | :------------------------------------------------------------------------------------------------------ | :----------: | :------------------------------------------------------------------------------------------------------------- |
-| Site Url                                                                                                | **Required** | Site where the sourcefiles are located.                                                                        |
-| Document Library Title                                                                                  | **Required** | Document library where the sourcefiles are located.                                                            |
+| Site Url                                                                                                | **Required** | Site where the source files are located.                                                                        |
+| Document Library Title                                                                                  | **Required** | Document library where the source files are located.                                                            |
 | [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) |  *Optional*  | Selects which source files will be copied. It could be all files in the document library or only some of them. |
 ##### Destination location
 | Parameter | Type | Description |
 | :--- | :--: | :--- |
 | Site Url | **Required<br> Choice** | Destination site where the sites will be copied. |
 | Document Library Title | **Required** | Name of the library where the files will be copied. |
-| [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional* | You can specify a folder in the document library where thefiles will be copied.
+| [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional* | You can specify a folder in the document library where the files will be copied.
 
 
 ## How this Solution works
@@ -50,9 +50,9 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Limitations
 
-This solution only covers simple copy of the files at the moment. Only metadata that exists in the source and destiantion library will be copied.
+This solution only covers simple copy of the files at the moment. Only metadata that exists in the source and destination library will be copied.
 
-In the future, it is planned this solution can also move files,  including version history, manage metadata and content types.
+In the future, it is planned this solution can also move files, including version history, manage metadata and content types.
 
 <br>
 

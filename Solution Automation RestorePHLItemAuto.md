@@ -5,11 +5,11 @@
 ## Description
 
 Copy files from the Preservation Hold Library across the selected sites, to their original location. This _solution_ only supports files and no items.
-Metadata from columns won't be copied a at this time. Only the file.
+Metadata from columns won't be copied at this time. Only the file.
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -18,7 +18,7 @@ Run the solution with and account with at least *SharePoint Admin* role.
 | :--- | :--: | :--- |
 | Original location | **Required<br> Choice** | Files will be restored on their original location. Folders will be created if needed. |
 | Target location | **Required<br> Choice** | If needed the restoration to take place on a specific folder instead of the original location. |
-| Number of versions to keep | *Optional*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored.. |
+| Number of versions to keep | *Optional*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored. |
 ##### [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOPreservationHoldLibraryParameters)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)

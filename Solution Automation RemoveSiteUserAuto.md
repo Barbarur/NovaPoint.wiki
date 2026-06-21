@@ -4,7 +4,7 @@
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -16,6 +16,6 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 1. Collects the required Sites.
 2. Add account as Site Collection Admin.
-3. Check is the user is on the User list of the site.
+3. Check if the user is on the User list of the site.
 4. If the user is found on the site, the account will be removed from site users list.
 5. Records the information for each action in a CSV file.

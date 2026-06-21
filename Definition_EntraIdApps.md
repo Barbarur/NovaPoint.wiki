@@ -14,7 +14,7 @@ How it works:
 - If the user cannot access a resource, the app cannot either.
 
 When to choose this for your desktop app:
-- Your app needs to access only the resources the user has already access.
+- Your app needs to access only the resources the user already has access.
 - You want individual user identities to appear in audit logs.
 
 ### 2. Application Permissions (App-Only)

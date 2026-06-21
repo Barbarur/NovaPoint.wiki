@@ -8,7 +8,7 @@ Delete files from the Preservation Hold Library across the selected sites.
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role. Target sites should be excluded from the retention policy applied on them.
+Run the solution with an account with at least *SharePoint Admin* role. Target sites should be excluded from the retention policy applied on them.
 
 ## Parameters
 

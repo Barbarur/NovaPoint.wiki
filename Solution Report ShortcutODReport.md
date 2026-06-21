@@ -16,7 +16,7 @@ This report will provide the below information for each Shortcut in OneDrive:
 
 ## Requirements
 
-Run the solution with and account with access to *SharePoint Admin Center*.
+Run the solution with an account with access to *SharePoint Admin Center*.
 
 ## Parameters
 

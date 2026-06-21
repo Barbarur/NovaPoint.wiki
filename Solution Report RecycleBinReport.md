@@ -4,7 +4,7 @@
 
 ## Requirements
 
-Run the solution with and account with at least *SharePoint Admin* role.
+Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 
@@ -21,4 +21,4 @@ Run the solution with and account with at least *SharePoint Admin* role.
 
 <br>
 
-[![RecycleBinReport 0.8.1](https://img.youtube.com/vi/LxCGtlWtHwI/hqdefault.jpg)](https://youtu.be/LxCGtlWtHwI),
+[![RecycleBinReport 0.8.1](https://img.youtube.com/vi/LxCGtlWtHwI/hqdefault.jpg)](https://youtu.be/LxCGtlWtHwI)
