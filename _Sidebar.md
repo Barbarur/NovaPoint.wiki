@@ -5,6 +5,20 @@
 - [Funding](https://buymeacoffee.com/novapoint)
 
 
+## Directory
+**Groups**
+- [Directory Groups](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetDirectoryGroup)
+
+**Applications**
+- [Application Audit](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetDirectoryAppAudit)
+- [Directory Applications (App Registrations)](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetDirectoryRegApplication)
+- [Enterprise Apps (Service Principals)](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetDirectoryServicePrincipal)
+
+
+## Device Management
+- [Intune Managed Devices](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetManagedDevices)
+
+
 ## Report
 
 **Sites Collections and Subsites**
