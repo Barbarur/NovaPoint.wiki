@@ -1,4 +1,4 @@
-# Check in files
+# Check-In files
 
 **Solution Code**: *CheckInFileAuto*
 

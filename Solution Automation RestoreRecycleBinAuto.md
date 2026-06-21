@@ -1,4 +1,4 @@
-# Restore items from the recycle bin
+# Restore items from recycle bin
 
 **Solution Code**: *RestoreRecycleBinAuto*
 

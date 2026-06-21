@@ -1,4 +1,4 @@
-# Sharing Links Report
+# Sharing Links report
 
 **Solution Code**: *SharingLinksReport*
 

@@ -1,4 +1,4 @@
-# Copy or Duplicate files across sites
+# Copy or Duplicate Files across Sites
 
 **Solution Code**: *CopyDuplicateFileAuto*
 

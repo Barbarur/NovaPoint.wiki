@@ -1,4 +1,4 @@
-# Empty items the recycle bin
+# Delete items from recycle bin
 
 **Solution Code**: *ClearRecycleBinAuto*
 

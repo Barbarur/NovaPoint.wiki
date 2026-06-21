@@ -1,4 +1,4 @@
-# Check in files
+# Delete Site Collections and Subsites
 
 **Solution Code**: *RemoveSiteAuto*
 

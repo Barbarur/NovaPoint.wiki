@@ -1,4 +1,4 @@
-# Recycle bin items report
+# Recycle bin report
 
 **Solution Code**: *RecycleBinReport*
 

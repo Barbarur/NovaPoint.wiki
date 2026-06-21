@@ -1,4 +1,4 @@
-# Ckear the recycle bin
+# Add or Remove user as Admin
 
 **Solution Code**: *SetSiteCollectionAdminAuto*
 

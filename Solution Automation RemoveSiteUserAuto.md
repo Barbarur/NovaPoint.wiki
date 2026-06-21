@@ -1,4 +1,4 @@
-# Remove a user from all Site Collections
+# Remove user from Site
 
 **Solution Code**: *RemoveSiteUserAuto*
 
