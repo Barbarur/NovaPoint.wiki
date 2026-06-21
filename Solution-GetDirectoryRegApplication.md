@@ -60,5 +60,5 @@ This Solution has no parameters.
 
 ## Notes
 
-See [Understanding Entra ID App Types](https://github.com/Barbarur/NovaPoint/wiki/Definition_EntraIdApps)
+See [Understanding Entra ID App Types](https://github.com/Barbarur/NovaPoint/wiki/Definitions-EntraIdApps)
 for the difference between delegated and application permissions.
