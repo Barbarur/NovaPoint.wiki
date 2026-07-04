@@ -15,7 +15,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 
 ##### Actions
 | Parameter | Type | Description |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Original location | **Required<br> Choice** | Files will be restored on their original location. Folders will be created if needed. |
 | Target location | **Required<br> Choice** | If needed the restoration to take place on a specific folder instead of the original location. |
 | Number of versions to keep | *Optional*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored. |

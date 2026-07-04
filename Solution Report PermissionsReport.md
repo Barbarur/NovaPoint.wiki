@@ -7,7 +7,7 @@
 This report will provide the below information:
 
 | Column Title | Description
-| ---- | --- |
+| --- | --- |
 | LocationType | Identify if the location is a Site, a List or an Item.
 | LocationName | Name of the Site, List or Item.
 | LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location.
@@ -26,7 +26,7 @@ Run the solution with an account with at least *SharePoint Admin* role and *Azur
 
 ##### Permissions filter
 | Parameter | Type | Definition |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Site user list only | **Required<br> Choice** | The Solution will bring a list of all users in *All People* page of the Site. It's an overview of all users and groups that are registered on the site, independently of the permissions level, the location where they have access, or even if they don't have access anymore to the site. |
 | Detailed report | **Required<br> Choice** | Report will include the permissions for the users on each of the locations selected below. |
 | Site Collection Admin | *Optional* | List of users and groups that are Site Collection Admins |

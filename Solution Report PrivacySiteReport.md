@@ -6,13 +6,13 @@
 
 This report will collect all teams sites connected to a Microsoft 365 and return a report with the below information:
 
-| Column Title | Description                                                |
-| ------------ | ---------------------------------------------------------- |
-| SiteTitle    | Name of the Teams Site                                     |
-| SiteUrl      | URL of the Teams Site                                      |
-| GroupId      | Object ID of the MS365 group connected to the site.        |
-| Privacy      | Privacy settings of the MS365 group connected to the site. |
-| Remarks      | Additional information.                                    |
+| Column Title | Description |
+| --- | --- |
+| SiteTitle | Name of the Teams Site |
+| SiteUrl | URL of the Teams Site |
+| GroupId | Object ID of the MS365 group connected to the site. |
+| Privacy | Privacy settings of the MS365 group connected to the site. |
+| Remarks | Additional information. |
 
 ## Requirements
 

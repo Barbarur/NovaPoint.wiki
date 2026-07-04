@@ -15,20 +15,20 @@ Run the solution with an account with at least *SharePoint Admin* role.
 ##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### Source location
-| Parameter                                                                                               |          Type          | Description                                                                                                    |
-| :------------------------------------------------------------------------------------------------------ | :--------------------: | :------------------------------------------------------------------------------------------------------------- |
-| Site Url                                                                                                | **Required<br>choice** | Site where the source files are located.                                                                       |
-| Document Library Title                                                                                  |      **Required**      | Document library where the source files are located.                                                           |
-| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) |       *Optional*       | Selects which source files will be copied. It could be all files in the document library or only some of them. |
+| Parameter | Type | Description |
+| :-- | :-: | :-- |
+| Site Url | **Required<br>choice** | Site where the source files are located. |
+| Document Library Title | **Required** | Document library where the source files are located. |
+| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) | *Optional* | Selects which source files will be copied. It could be all files in the document library or only some of them. |
 ##### Action
 
-| Parameter |          Type          | Description                                                                                                                                    |
-| :-------- | :--------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------- |
-| Copy      | **Required<br>choice** | A copy of the last version will be created. Metadata (Created, Created by, Modify and Modify By) of the new file will reflect the copy action. |
-| Duplicate | **Required<br>choice** | A full duplication will be created on the target location. All versions will be recreated and metadata will be the same as the original file.  |
+| Parameter | Type | Description |
+| :-- | :-: | :-- |
+| Copy | **Required<br>choice** | A copy of the last version will be created. Metadata (Created, Created by, Modify and Modify By) of the new file will reflect the copy action. |
+| Duplicate | **Required<br>choice** | A full duplication will be created on the target location. All versions will be recreated and metadata will be the same as the original file. |
 ##### Destination location
 | Parameter | Type | Description |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Site Url | **Required<br> Choice** | Destination site where the sites will be copied. |
 | Document Library Title | **Required** | Name of the library where the files will be copied. |
 | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional* | You can specify a folder in the document library where the files will be copied.

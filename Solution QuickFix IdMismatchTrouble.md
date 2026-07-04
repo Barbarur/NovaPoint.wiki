@@ -11,7 +11,7 @@ It resolves the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/main/kb
 > This solution is limited to Delegated permissions. Due to SharePoint API limitations to handle users' information.
 
 | API | Delegated | Application |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Microsoft Graph | User.Read | NA
 | SharePoint  | AllSites.FullControl | NA
 | RBAC | SharePoint Admin | NA
@@ -24,7 +24,7 @@ It resolves the [ID Mismatch](https://github.com/Barbarur/NovaPoint/blob/main/kb
 #### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
 #### Affected user
 | Parameter | Type | Description |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | User UPN | **Required** | UPN of the user affected by the ID Mismatch issue. |
 #### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 #### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)

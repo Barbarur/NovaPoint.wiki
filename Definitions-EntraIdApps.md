@@ -35,8 +35,8 @@ When to choose this:
 
 ## Configuration Summary
 
-| | Delegated | App-Only |
-| :--- | :--- | :--- |
+|  | Delegated | App-Only |
+| :-- | :-- | :-- |
 | A user signs in | Yes | No |
 | Needs a certificate | No | Yes |
 | Runs unattended | No | Yes |

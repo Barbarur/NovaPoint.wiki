@@ -96,7 +96,7 @@ Export-PfxCertificate -Cert $cert -FilePath "$HOME\NovaPoint.pfx" -Password $pwd
 2. Add a new **App-Only** app and fill in:
 
 | Setting | Where to find this value |
-| :--- | :--- |
+| :-- | :-- |
 | Name | Any label you choose to identify this app in NovaPoint. |
 | Tenant ID | *Entra ID > App registrations > your App > Overview* > **Directory (tenant) ID** |
 | Client ID | *Entra ID > App registrations > your App > Overview* > **Application (client) ID** |

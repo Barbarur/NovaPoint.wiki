@@ -10,7 +10,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 
 ##### Target user account
 | Parameter | Type | Definition |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | User UPN | **Required** | User UPN from which you want to modify the Site Collection Admin access. |
 | Add as Admin | **Required<br> Choice** | Target user will be added as Site Collection Admin of the selected sites. |
 | Remove as Admin | **Required<br> Choice** | Target user will be removed as Site Collection Admin of the selected sites. |

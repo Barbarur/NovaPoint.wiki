@@ -15,7 +15,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 
 ##### File with the list of Sites to delete
 | Parameter | Type | Definition |
-| :--- | :---: | :--- |
+| :-- | :-: | :-- |
 | File with the list of sites | **Required** | A single text file with the list of all sites URLs. |
 
 

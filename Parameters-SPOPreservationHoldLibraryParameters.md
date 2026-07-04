@@ -1,7 +1,7 @@
 # Parameters Preservation Hold Library
 
 | Parameter | Type | Definition |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | All files | **Required<br> Choice** | The _Solution_ will include all the files in the Preservation Hold Library. |
 | Filter items | **Required<br> Choice** | The *Solution* will include only items matching  the below conditions. |
 | Filter by date | *Optional* | Apply filter by date for the files to include in the _Solution_. |

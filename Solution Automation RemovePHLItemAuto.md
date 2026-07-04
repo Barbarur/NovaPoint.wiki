@@ -14,7 +14,7 @@ Run the solution with an account with at least *SharePoint Admin* role. Target s
 
 ##### Actions
 | Parameter | Type | Description |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Delete | **Required<br> Choice** | Files will be hard deleted from the target sites. |
 | Recycle | **Required<br> Choice** | Files will be sent to the recycle bin of the target sites. |
 ##### [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOPreservationHoldLibraryParameters)

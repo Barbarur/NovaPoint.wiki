@@ -15,9 +15,9 @@ Run the solution with an account with at least *SharePoint Admin* role.
 ##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
 ##### Check in Actions
 | Parameter | Type | Description |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | Major version | **Required<br> Choice** | Check in file as a major version. |
-| Minor version | **Required<br> Choice** | Check in file as a minor version.  |
+| Minor version | **Required<br> Choice** | Check in file as a minor version. |
 | Discard check out | **Required<br> Choice** | it will discard any changes made on the file and revert to the latest version. |
 | Check in comment | *Optional* | Comment to be recorded on the checked in version. |
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)

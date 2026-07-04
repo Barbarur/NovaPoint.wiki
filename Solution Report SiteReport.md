@@ -6,27 +6,27 @@
 
 This report will provide the below information:
 
-| Column Title                  | Site Collection<br>Basic | Subsite Basic | Optional |
-| :---------------------------- | :----------------------: | :-----------: | :------: |
-| SiteTitle                     |            x             |       x       |          |
-| SiteUrl                       |            x             |       x       |          |
-| GroupID                       |            x             |       x       |          |
-| SiteTemplate                  |            x             |       x       |          |
-| IsSubsite                     |            x             |       x       |          |
-| ConnectedtoTeams              |                          |               |          |
-| TeamsChannel                  |                          |               |          |
-| StorageQuotaGB                |            x             |               |          |
-| StorageUsedGB                 |            x             |               |          |
-| StorageWarningPercentageLevel |            x             |               |          |
-| LastContentModifiedDate       |            x             |       x       |          |
-| LockState                     |            x             |               |          |
-| IsHubSite                     |                          |               |    x     |
-| HubSiteId                     |                          |               |    x     |
-| ParentHubSiteId               |                          |               |    x     |
-| Classification                |                          |               |    x     |
-| SharingLinks                  |                          |               |    x     |
-| Privacy                       |                          |               |    x     |
-| Remarks                       |            x             |       x       |    x     |
+| Column Title | Site Collection<br>Basic | Subsite Basic | Optional |
+| :-- | :-: | :-: | :-: |
+| SiteTitle | x | x |  |
+| SiteUrl | x | x |  |
+| GroupID | x | x |  |
+| SiteTemplate | x | x |  |
+| IsSubsite | x | x |  |
+| ConnectedtoTeams |  |  |  |
+| TeamsChannel |  |  |  |
+| StorageQuotaGB | x |  |  |
+| StorageUsedGB | x |  |  |
+| StorageWarningPercentageLevel | x |  |  |
+| LastContentModifiedDate | x | x |  |
+| LockState | x |  |  |
+| IsHubSite |  |  | x |
+| HubSiteId |  |  | x |
+| ParentHubSiteId |  |  | x |
+| Classification |  |  | x |
+| SharingLinks |  |  | x |
+| Privacy |  |  | x |
+| Remarks | x | x | x |
 
 ## Requirements
 
@@ -36,13 +36,13 @@ This report will provide the below information:
 
 ##### Site Details filter
 
-| Parameter              |          Type           | Definition                                                                                          |
-| :--------------------- | :---------------------: | :-------------------------------------------------------------------------------------------------- |
-| Basic report           | **Required<br> Choice** | Base properties per site.                                                                           |
-| Include Hub details    |       *Optional*        | Request the report to include the information about Hub association for the site collections.       |
-| Include Classification |       *Optional*        | Request the report to include the Site Classification.                                              |
-| Include Sharing Links  |       *Optional*        | Request the report to include the number of Sharing Links on the site.                              |
-| Include Privacy        |       *Optional*        | Request the report to include the Privacy settings of the MS365 group connected to the Teams sites. |
+| Parameter | Type | Definition |
+| :-- | :-: | :-- |
+| Basic report | **Required<br> Choice** | Base properties per site. |
+| Include Hub details | *Optional* | Request the report to include the information about Hub association for the site collections. |
+| Include Classification | *Optional* | Request the report to include the Site Classification. |
+| Include Sharing Links | *Optional* | Request the report to include the number of Sharing Links on the site. |
+| Include Privacy | *Optional* | Request the report to include the Privacy settings of the MS365 group connected to the Teams sites. |
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 

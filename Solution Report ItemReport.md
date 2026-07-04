@@ -25,7 +25,7 @@ This report will provide the below information for each Item and File:
 ## Requirements
 
 | API | Delegated | Application |
-| :--- | :-- | :--- |
+| :-- | :-- | :-- |
 | Microsoft Graph | User.Read | Sites.Read.All
 | SharePoint  | AllSites.FullControl | Sites.FullControl.All
 | RBAC | SharePoint Admin | NA

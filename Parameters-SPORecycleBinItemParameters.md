@@ -1,7 +1,7 @@
 # Parameters Recycle bin items filter
 
 | Parameter | Type | Definition |
-| :--- | :--: | :--- |
+| :-- | :-: | :-- |
 | All items | **Required<br> Choice** | The solution applies to all recycle bin items. |
 | Filter items | **Required<br> Choice** | The solution applies only to the recycle bin items matching the below parameters\. |
 | First Stage | **Required<br> Choice** | *Solution* will take effect on the first stage of the recycle bin. |
