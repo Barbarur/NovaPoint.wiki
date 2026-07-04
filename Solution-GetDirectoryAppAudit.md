@@ -9,6 +9,20 @@ with its App Registration, surfacing credentials, owners, sign-on configuration,
 permissions and (optionally) recent sign-in activity. The `NeedsReview` column aggregates
 all detected concerns into a single actionable field.
 
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | Application.Read.All <br> Directory.Read.All <br> AuditLog.Read.All* | Application.Read.All <br> AuditLog.Read.All* |
+| RBAC | Global Reader** | NA |
+
+*`AuditLog.Read.All` is only needed when **Include sign-in activity** is enabled, and that
+data requires a Microsoft Entra ID P1/P2 tenant.*
+**Global Reader, Application Administrator or Cloud Application Administrator.*
+
+## Report
+
 | Column Title | Description |
 | :--- | :--- |
 | Id / DisplayName / AppId | Service principal identity |
@@ -33,17 +47,6 @@ all detected concerns into a single actionable field.
 | HasOrphanedApplicationPermissions | App has grants not declared in the registration |
 | NeedsReview | Aggregated list of all detected concerns |
 | Remarks | Remarks/errors captured while building the row |
-
-## Requirements
-
-| API | Delegated | Application |
-| :--- | :--: | :--- |
-| Microsoft Graph | Application.Read.All <br> Directory.Read.All <br> AuditLog.Read.All* | Application.Read.All <br> AuditLog.Read.All* |
-| RBAC | Global Reader** | NA |
-
-*`AuditLog.Read.All` is only needed when **Include sign-in activity** is enabled, and that
-data requires a Microsoft Entra ID P1/P2 tenant.*
-**Global Reader, Application Administrator or Cloud Application Administrator.*
 
 ## Parameters
 

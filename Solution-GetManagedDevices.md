@@ -11,7 +11,16 @@ performs a compliance assessment (see *How this Solution works*).
 Two tables are produced: a **Report** table (one row per device) and a **Summary**
 table (one row per platform).
 
-### Report
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | DeviceManagementManagedDevices.Read.All | DeviceManagementManagedDevices.Read.All |
+| RBAC | Intune Administrator* | NA |
+
+*Global Reader or another admin role that can read Intune managed devices.*
+
+## Report
 
 | Column Title | Description |
 | :--- | :--- |
@@ -59,15 +68,6 @@ table (one row per platform).
 | FalsePositive | Devices reporting non-compliant but with no failing (non-default) policy |
 | MissingPolicy | Devices with no compliance policy assigned |
 | NotCompliant | Devices with a genuine policy failure |
-
-## Requirements
-
-| API | Delegated | Application |
-| :--- | :--: | :--- |
-| Microsoft Graph | DeviceManagementManagedDevices.Read.All | DeviceManagementManagedDevices.Read.All |
-| RBAC | Intune Administrator* | NA |
-
-*Global Reader or another admin role that can read Intune managed devices.*
 
 ## Parameters
 

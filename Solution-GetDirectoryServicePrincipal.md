@@ -7,6 +7,18 @@
 This report lists the Enterprise Applications (service principals) in your Entra ID
 tenant, including their sign-on configuration, credentials, owners and granted permissions.
 
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | Application.Read.All <br> Directory.Read.All | Application.Read.All |
+| RBAC | Global Reader* | NA |
+
+*Global Reader, Application Administrator or Cloud Application Administrator.*
+
+## Report
+
 | Column Title | Description |
 | :--- | :--- |
 | Id | Service principal object ID |
@@ -30,15 +42,6 @@ tenant, including their sign-on configuration, credentials, owners and granted p
 | GrantedDelegatedPermissions | Delegated (OAuth2) grants: `[Admin/User] Resource (scopes)` |
 | GrantedApplicationPermissions | Application role grants: `Resource (role)` |
 | Remarks | Remarks/errors captured while building the row |
-
-## Requirements
-
-| API | Delegated | Application |
-| :--- | :--: | :--- |
-| Microsoft Graph | Application.Read.All <br> Directory.Read.All | Application.Read.All |
-| RBAC | Global Reader* | NA |
-
-*Global Reader, Application Administrator or Cloud Application Administrator.*
 
 ## Parameters
 

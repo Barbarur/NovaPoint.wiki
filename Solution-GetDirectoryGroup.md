@@ -8,6 +8,15 @@ This report lists the groups in your Entra ID (Azure AD) tenant — Microsoft 36
 security groups, mail-enabled security groups and distribution lists — with their key
 properties. Owner and member-count details are optional (see *Parameters*).
 
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | User.Read <br> Group.Read.All | Group.Read.All |
+| RBAC | Group Administrator* | NA |
+
+*Global Reader or another admin role that can read Entra ID groups.*
+
 ## Report generated
 
 | Column Title | Description |
@@ -26,15 +35,6 @@ properties. Owner and member-count details are optional (see *Parameters*).
 | Visibility | Public / Private (only applicable to Microsoft 365 groups) |
 | Description | Description of the group |
 | Remarks | Remarks/errors captured while building the row |
-
-## Requirements
-
-| API | Delegated | Application |
-| :--- | :--: | :--- |
-| Microsoft Graph | User.Read <br> Group.Read.All | Group.Read.All |
-| RBAC | Group Administrator* | NA |
-
-*Global Reader or another admin role that can read Entra ID groups.*
 
 ## Parameters
 

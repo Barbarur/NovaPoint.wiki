@@ -8,6 +8,17 @@ This report lists the App Registrations in your Entra ID tenant, including their
 sign-in configuration, credentials, owners and the permissions they request. A
 `NeedsReview` column flags common hygiene/security concerns.
 
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :--: | :--- |
+| Microsoft Graph | Application.Read.All <br> Directory.Read.All | Application.Read.All |
+| RBAC | Global Reader* | NA |
+
+*Global Reader, Application Administrator or Cloud Application Administrator.*
+
+## Report
+
 | Column Title | Description |
 | :--- | :--- |
 | Id | Application object ID |
@@ -37,15 +48,6 @@ sign-in configuration, credentials, owners and the permissions they request. A
 `NeedsReview` combines any of: expired secret, expired certificate, wildcard redirect URI,
 implicit flow enabled, access-token flow enabled, excessive permissions, potential excessive
 access, no owners.
-
-## Requirements
-
-| API | Delegated | Application |
-| :--- | :--: | :--- |
-| Microsoft Graph | Application.Read.All <br> Directory.Read.All | Application.Read.All |
-| RBAC | Global Reader* | NA |
-
-*Global Reader, Application Administrator or Cloud Application Administrator.*
 
 ## Parameters
 
