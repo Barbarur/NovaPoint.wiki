@@ -60,6 +60,7 @@ data requires a Microsoft Entra ID P1/P2 tenant.*
 | Include SP owners (Microsoft apps) | *Optional* | Fetch owners for Microsoft-owned apps (default off). |
 | Include SP owners (third-party apps) | *Optional* | Fetch owners for third-party apps (default off). |
 | Include sign-in activity | *Optional* | Fetch last-30-day sign-in activity (requires `AuditLog.Read.All` + Entra ID P1/P2; default off). |
+| Include non-application service principals | *Optional* | Include service principals whose type is not `Application` (managed identities, legacy, etc.). Application-type principals are always included (default off). |
 
 By default (all "include" options off except internal-app owners) the report covers only
 **internally owned** applications.
