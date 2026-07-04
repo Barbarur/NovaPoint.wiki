@@ -4,7 +4,17 @@
 
 ## Description
 
-This report will provide the below information:
+It generates a report of SharePoint Sites.
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :-- | :--- |
+| Microsoft Graph | Sites.Read.All | Sites.Read.All |
+| SharePoint | Sites.FullControl.All | AllSites.FullControl |
+| RBAC | SharePoint Administrator | NA |
+
+## Report
 
 | Column Title | Site Collection<br>Basic | Subsite Basic | Optional |
 | :-- | :-: | :-: | :-: |
@@ -27,10 +37,6 @@ This report will provide the below information:
 | SharingLinks |  |  | x |
 | Privacy |  |  | x |
 | Remarks | x | x | x |
-
-## Requirements
-
-- *SharePoint Admin* role.
 
 ## Parameters
 

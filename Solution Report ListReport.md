@@ -4,7 +4,19 @@
 
 ## Description
 
-This report will provide the below information for each Item and File:
+This report will provide the information for each Item and File.
+
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :-- | :--- |
+| Microsoft Graph | Sites.Read.All | Sites.Read.All |
+| SharePoint | Sites.FullControl.All | AllSites.FullControl |
+| RBAC | SharePoint Administrator | NA |
+
+## Report
+
 - SiteURL
 - ListType
 - ListDefaultViewUrl
@@ -19,10 +31,6 @@ This report will provide the below information for each Item and File:
 - IRM_Emabled
 - Rquest_ForceCheckout
 - Remarks
-
-## Requirements
-
-Run the solution with an account with at least *SharePoint Admin* role.
 
 ## Parameters
 

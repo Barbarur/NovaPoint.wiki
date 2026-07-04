@@ -4,7 +4,18 @@
 
 ## Description
 
-This report will provide the below information for each Shortcut in OneDrive:
+This report will provide the information for each Shortcut in OneDrive.
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :-- | :--- |
+| Microsoft Graph | Sites.Read.All | Sites.Read.All |
+| SharePoint | Sites.FullControl.All | AllSites.FullControl |
+| RBAC | SharePoint Administrator | NA |
+
+## Report
+
 - SiteUrl
 - ListTitle
 - ListType
@@ -13,10 +24,6 @@ This report will provide the below information for each Shortcut in OneDrive:
 - ShortcutPath
 - TargetSite
 - Remarks
-
-## Requirements
-
-Run the solution with an account with access to *SharePoint Admin Center*.
 
 ## Parameters
 

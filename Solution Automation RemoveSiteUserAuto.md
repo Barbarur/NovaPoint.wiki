@@ -4,7 +4,11 @@
 
 ## Requirements
 
-Run the solution with an account with at least *SharePoint Admin* role.
+| API | Delegated | Application |
+| :--- | :-- | :--- |
+| Microsoft Graph | Sites.Read.All | Sites.Read.All |
+| SharePoint | Sites.FullControl.All | AllSites.FullControl |
+| RBAC | SharePoint Administrator | NA |
 
 ## Parameters
 

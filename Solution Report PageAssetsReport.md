@@ -6,7 +6,17 @@
 The folder *Site Pages* in the Library ***Site Assets*** usually includes the files, mainly images, uploaded directly to a page. Files are inside a separate folder per page.
 Unfortunately the folder name is the original name of the page, which many times is a generic alphanumeric name given by SharePoint to the page until the user gives a title to the page. Therefore it's difficult to map which folder belongs to which page.
 If the page is deleted, the folder is not deleted, leaving behind unused files on the site.
-##### PageAssetsReport
+
+## Requirements
+
+| API | Delegated | Application |
+| :--- | :-- | :--- |
+| Microsoft Graph | Sites.Read.All | Sites.Read.All |
+| SharePoint | Sites.FullControl.All | AllSites.FullControl |
+| RBAC | SharePoint Administrator | NA |
+
+## Report
+### PageAssetsReport
 Files that are currently used on existing pages will be added to this report. Information Included on this report:
 
 | Column Title | Description |
@@ -22,7 +32,8 @@ Files that are currently used on existing pages will be added to this report. In
 | SiteAssetId | ID of the site asset file used on the page. |
 | SiteAssetUrl | URL of the site asset file used on the page. |
 | Remarks | Additional information |
-##### UnusedAssetsReport
+
+### UnusedAssetsReport
 Site asset files that are not used by any of the existing pages will be added on this report. Information Included on this report:
 
 | Column Title | Description |
@@ -32,10 +43,6 @@ Site asset files that are not used by any of the existing pages will be added on
 | SiteAssetId | ID of the site asset file used on the page. |
 | SiteAssetUrl | URL of the site asset file used on the page. |
 | Remarks | Additional information |
-
-## Requirements
-
-Run the solution with and account with at least *SharePoint Admin* role.
 
 ## Parameters
 

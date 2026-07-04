@@ -4,7 +4,18 @@
 
 ## Description
 
-This report will provide the below information for each Item and File:
+This report will provide the information for each Item and File.
+
+## Requirements
+
+| API | Delegated | Application |
+| :-- | :-- | :-- |
+| Microsoft Graph | User.Read | Sites.Read.All
+| SharePoint  | AllSites.FullControl | Sites.FullControl.All
+| RBAC | SharePoint Admin | NA
+
+## Report
+
 - SiteUrl
 - ListTitle
 - ListType
@@ -21,14 +32,6 @@ This report will provide the below information for each Item and File:
 - ItemSizeMb
 - ItemSizeTotalMB
 - Remarks
-
-## Requirements
-
-| API | Delegated | Application |
-| :-- | :-- | :-- |
-| Microsoft Graph | User.Read | Sites.Read.All
-| SharePoint  | AllSites.FullControl | Sites.FullControl.All
-| RBAC | SharePoint Admin | NA
 
 
 ## Parameters
