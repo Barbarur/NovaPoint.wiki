@@ -27,6 +27,8 @@ data requires a Microsoft Entra ID P1/P2 tenant.*
 | :--- | :--- |
 | Id / DisplayName / AppId | Service principal identity |
 | ServicePrincipalType | Application, ManagedIdentity, Legacy, etc. |
+| SignInEnabled | Whether users are enabled to sign in to the enterprise app / service principal (the Entra "Enabled for users to sign-in?" toggle); disabled apps are also flagged in NeedsReview |
+| AppActivationStatus | App-registration activation state — `Active` / `Deactivated` (the Entra "Deactivate application" feature); blank for apps not registered in this tenant. Deactivated apps are also flagged in NeedsReview |
 | AppOwnerOrganizationId / AppOwnerOrganization | Owning tenant, classified Internal / Microsoft / Third Party |
 | PublisherName / PublisherDomain | Verified publisher and domain |
 | ApplicationAudience | Single tenant / Multitenant / Personal, etc. |
@@ -82,3 +84,7 @@ This audit is the most comprehensive of the three directory reports; use
 `GetDirectoryServicePrincipal` or `GetDirectoryRegApplication` for a lighter, single-object
 view. Credential status is summarised as `None` / `Valid` / `Expired`, with counts in the
 `*Details` columns.
+
+`AppActivationStatus` is read from the Microsoft Graph **beta** endpoint
+(`GET /beta/applications?$select=…,isDisabled`), because the underlying `isDisabled`
+property is not yet available in Graph v1.0.
