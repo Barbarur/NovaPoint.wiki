@@ -46,6 +46,12 @@ user account. For the difference between app types, see
 
 4. Click **Grant admin consent for *\<your tenant\>***.
 
+> [!NOTE]
+> Some of the newer Directory and Device Management Solutions need extra **Delegated** permissions (for example *Application.Read.All*, *AuditLog.Read.All* or *DeviceManagementManagedDevices.Read.All*). Add them only if you plan to use those Solutions — each one is listed on its own page.
+
+> [!NOTE]
+> *Add users to groups by installed app* is the only Solution that **writes** group membership. The *Directory.ReadWrite.All* permission above already allows this; grant the narrower *GroupMember.ReadWrite.All* instead if you prefer to keep the App to the least privilege it needs.
+
 ![AppAPIPermissions](https://github.com/Barbarur/NovaPoint/blob/main/res/doc/AppAPIPermissions.png)
 
 <br>
