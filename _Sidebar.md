@@ -17,6 +17,7 @@
 
 ## Device Management
 - [Intune Managed Devices](https://github.com/Barbarur/NovaPoint/wiki/Solution-GetManagedDevices)
+- [Add users to groups by installed app](https://github.com/Barbarur/NovaPoint/wiki/Solution-AddUsersToGroupInstalledApps)
 
 
 ## Report
