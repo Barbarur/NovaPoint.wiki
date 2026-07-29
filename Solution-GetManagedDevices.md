@@ -16,6 +16,7 @@ table (one row per platform).
 | API | Delegated | Application |
 | :--- | :--: | :--- |
 | Microsoft Graph | DeviceManagementManagedDevices.Read.All | DeviceManagementManagedDevices.Read.All |
+| Microsoft Graph | User.Read.All | User.Read.All |
 | RBAC | Intune Administrator* | NA |
 
 *Global Reader or another admin role that can read Intune managed devices.*
@@ -78,11 +79,14 @@ This Solution has no parameters.
 1. Retrieves all managed devices from Intune.
 2. For each **Windows** device that is **not** compliant, retrieves its compliance policy
    states and computes a `NonComplianceAssessment`:
-   - *Retired – No user* — no primary user assigned.
+   - *Retired – No user* — no primary user assigned, or the assigned primary user no
+     longer exists in Entra ID (deleted, including still in the recycle bin).
    - *Retired – Inactive* — last sync older than 30 days.
-   - *No Compliance policy assigned* — only the built-in default policy applies.
+   - *No Compliance policy assigned* — only the built-in default policy applies and the
+     primary user still exists in Entra ID.
    - *False Positive* — a policy is assigned but none is actually failing.
-   - Otherwise a `Policy > Setting: reason` list of the failing settings.
+   - Otherwise a `Policy > Setting: reason` list of the failing settings, provided the
+     primary user still exists in Entra ID.
 3. Writes one row per device to the **Report** table and aggregates per-platform counters
    into the **Summary** table.
 
@@ -90,3 +94,18 @@ This Solution has no parameters.
 
 The compliance assessment (step 2) is only performed for Windows devices that report as
 non-compliant; other platforms are reported as-is.
+
+When a device has no compliance policy assigned or a genuine policy failure — the
+**MissingPolicy** and **NotCompliant** Summary columns — its primary user is looked up in
+Entra ID. Neither is worth acting on if that user is gone: the device is a leftover of a
+deleted account, so it is assessed as *Retired – No user* instead and counted under
+**Retired**. Devices assessed as *False Positive* are left alone.
+
+A deleted user is taken out of the directory straight away and kept in the recycle bin for
+30 days before hard deletion, so it no longer resolves whether it is soft-deleted or already
+gone for good — either way the device counts as a leftover and is assessed as *Retired – No
+user* rather than as a policy problem.
+
+The lookup is performed once per distinct primary user. If it fails for any other reason,
+the original assessment is kept and the error is written to `Remarks`, so a failed lookup is
+never reported as a deleted account.
