@@ -70,7 +70,42 @@ user account. For the difference between app types, see
 
 3. Save the settings.
 
-> [!NOTE]
-> Because this is a Delegated app, you will be asked to sign in the first time you run a Solution. Enable **Save Access Token** to avoid signing in every time. To switch the account used, run **Delete Cache** so the stored credentials are purged and you can authenticate again.
+<br>
+
+## 4. What a Delegated app can actually do
+
+A Delegated app never has more access than the person signed in. The permissions granted in step 2 only decide *which* APIs the app may call on your behalf — what happens on each service is still decided by your user permissions and Entra ID access.
+
+In practice that means:
+
+- **Both sides must allow the action.** If *AllSites.FullControl* is consented but your account is not an admin of a site, the Solution still fails for that site.
+- **Admin-scope Solutions need an admin role.** Anything that reads the whole tenant or writes at tenant level expects your account to hold *SharePoint Administrator* (or *Global Administrator*).
+- **Your actions are logged as you.** Every change a Solution makes is attributed to the signed-in user, not to the app.
+- **Site Collection Admin options apply.** Because the app acts as you, the
+  [Add or Remove user as Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters) options are available and are often what makes a site reachable in the first place.
+
+<br>
+
+## 5. Signing in and the access token cache
+
+Because this is a Delegated app, you will be asked to sign in the first time you run a Solution. Keep *Should NovaPoint cache access token for this client?* enabled to avoid signing in on every run — the token is then stored by the operating system (Windows Credential store, macOS Keychain, Linux keyring).
+
+**Settings** > **Delete Cache** purges the stored tokens for all Delegated apps. Use it when you want to:
+- Sign in with a different account,
+- Force a fresh sign-in after your permissions or roles changed.
+
+### Roles activated through PIM
+
+If your admin roles are *eligible* rather than permanently assigned and you activate them through **Privileged Identity Management (PIM)**, Microsoft does not always issue NovaPoint a new access token that carries the freshly activated role. The cached token is still valid — it simply predates the activation — so Solutions keep failing with *access denied* or *401 / 403* errors even though the Entra ID portal shows the role as active.
+
+If that happens:
+
+1. Confirm in [Entra ID](https://entra.microsoft.com/) that the role activation is **Active**, not just **Eligible** or pending approval.
+2. In NovaPoint, go to **Settings** and click **Delete Cache**.
+3. Run the Solution again and sign in when prompted. The new token is issued after the activation and includes the role.
+
+The same applies in reverse: after a PIM activation expires, a cached token may keep working for a while. Delete the cache if you want NovaPoint to reflect your current roles exactly.
+
+<br>
 
 Your app is now ready. Head back to [Setup](https://github.com/Barbarur/NovaPoint/wiki/Start-Setup) to install NovaPoint (if you haven't yet) and run your first Solution.

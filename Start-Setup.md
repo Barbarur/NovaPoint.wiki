@@ -20,3 +20,7 @@ Not sure which to choose? See [Understanding Entra ID App Types](https://github.
 Open **NovaPoint** and on the left navigation pane you can access the different group of solutions available. Once you select which solution you want to run, you will need to fill up the solution form with the information required and select the desired options to run the *Solution*.
 
 At the top-right of each solution form, you can see the button *Learn More* which will redirect you to the documentation of that specific *Solution*.
+
+## Solutions fail with *access denied*?
+
+With a **Delegated** app the signed-in user's own access decides what each Solution can do, and the access token is cached between runs. If you have just been granted a permission or activated an admin role — especially through **Privileged Identity Management (PIM)** — the cached token may still be the old one. Go to **Settings** > **Delete Cache** and sign in again. Details: [Signing in and the access token cache](https://github.com/Barbarur/NovaPoint/wiki/Start-RegisterDelegatedApp#5-signing-in-and-the-access-token-cache).

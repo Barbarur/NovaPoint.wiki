@@ -12,10 +12,14 @@ How it works:
 - A user must interactively sign in.
 - The app inherits exactly what that user is allowed to do.
 - If the user cannot access a resource, the app cannot either.
+- The consented permissions only define *which* APIs the app may call on the user's behalf; user's own permissions and Entra ID roles still decide what each call may do.
 
 When to choose this:
 - Your app needs to access only the resources the user already has access to.
 - You want individual user identities to appear in audit logs.
+
+> [!NOTE]
+> The access token is cached after sign-in, so a change to your permissions or roles — in particular an admin role activated through **Privileged Identity Management (PIM)** — may take time to be reflected due how Microsoft updates cached token. You might need to delete the cached token and sign in again to speed up the process. See [Signing in and the access token cache](https://github.com/Barbarur/NovaPoint/wiki/Start-RegisterDelegatedApp#5-signing-in-and-the-access-token-cache).
 
 ### 2. Application Permissions (App-Only)
 The app acts with its own identity, independent of any user.
