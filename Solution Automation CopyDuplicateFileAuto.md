@@ -19,7 +19,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 | :-- | :-: | :-- |
 | Site Url | **Required<br>choice** | Site where the source files are located. |
 | Document Library Title | **Required** | Document library where the source files are located. |
-| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) | *Optional* | Selects which source files will be copied. It could be all files in the document library or only some of them. |
+| [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) | *Optional* | Selects which source files will be copied. It could be all files in the document library or only some of them.<br><br>Wildcards are not supported on the *Library relative path of the folder*. The path of every file at the destination is built by replacing the source folder, so it has to target a single one. |
 ##### Action
 
 | Parameter | Type | Description |
@@ -32,6 +32,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 | Site Url | **Required<br> Choice** | Destination site where the sites will be copied. |
 | Document Library Title | **Required** | Name of the library where the files will be copied. |
 | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional* | You can specify a folder in the document library where the files will be copied.
+| Create the destination folder if it does not exist | *Optional* | If the folder specified above does not exist, the *Solution* will create it, including any missing parent folder. If not selected, the *Solution* will fail when the folder is missing. No folder is created when running in [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode). |
 
 
 ## How this Solution works
@@ -44,7 +45,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 6. Checks the destination Library exists.
 7. Checks the source library exists.
 8. Checks the destination Library exists.
-9. Checks the destination folder exists.
+9. Checks the destination folder exists. If it does not and *Create the destination folder if it does not exist* is selected, the folder is created, including any missing parent folder. Nothing is created when running in Report Mode.
 10. Gets all the files from the source location.
 11. Iterates through all the files and perform:
     - Copy/Duplicate item on the target location.
