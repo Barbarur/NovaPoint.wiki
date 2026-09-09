@@ -20,6 +20,11 @@ The *Solution* will apply only on files from recycle bin deleted before the spec
 ## Deleted By Email
 The *Solution* will apply only on files from recycle bin deleted by a specific user identified by the email.
 
+## Directory Role
+Entra ID role granting tenant wide permissions, such as *Global Administrator* or *SharePoint Administrator*. SharePoint shows it as a Security Group, but its members are the same on every Site, so the *Solutions* report the role itself instead of listing its users.
+
+Tenants created some years ago may still show the legacy names *Company Administrator* and *SharePoint Service Administrator* for these two roles.
+
 ## File Size above
 The *Solution* will apply only on files which size is greater than the specified size.
 

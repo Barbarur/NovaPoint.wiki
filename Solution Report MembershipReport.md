@@ -20,6 +20,6 @@ Run the solution with an account with at least *SharePoint Admin* and *Azure AD*
 
 1. Collects the required Sites.
 2. Add account as Site Collection Admin if required.
-3. Iterates through each site getting the membership users and connect with Entra ID for getting users of any MS365 group or Security Group.
+3. Iterates through each site getting the membership users and connect with Entra ID for getting users of any MS365 group or Security Group. [Directory Roles](https://github.com/Barbarur/NovaPoint/wiki/Definitions#directory-role) are reported without listing their users.
 4. Removes account as Site Collection Admin if required.
 5. Records the information for each action in a CSV file.

@@ -13,7 +13,7 @@ This report will provide the below information:
 | LocationUrl | Full URL or [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the location.
 | AccessType | Defines if the users have "Direct access" or through a "SharePoint Group".
 | GroupId | Id of the SharePoint Group if Access type is a "SharePoint Group"
-| AccountType | Defines if the account is a User or a Security Group.
+| AccountType | Defines if the account is a User, a Security Group or a [Directory Role](https://github.com/Barbarur/NovaPoint/wiki/Definitions#directory-role).
 | Users | List of users with access.
 | PermissionsLevels | Permission level that the users have.
 | Remarks | Any additional information for extended clarification or errors.
@@ -43,7 +43,7 @@ Run the solution with an account with at least *SharePoint Admin* role and *Azur
 1. Collects the required Sites.
 2. Add account as Site Collection Admin.
 3. Iterates through each site collecting the permissions per location as defined on the parameters permissions filter.
-4. Connects to Azure AD to collect users inside Security groups.
+4. Connects to Azure AD to collect users inside Security groups. [Directory Roles](https://github.com/Barbarur/NovaPoint/wiki/Definitions#directory-role) are reported without listing their users.
 5. Records the information for each action in a CSV file.
 
 ## Notes
