@@ -19,7 +19,8 @@ all detected concerns into a single actionable field.
 
 *`AuditLog.Read.All` is only needed when **Include sign-in activity** is enabled, and that
 data requires a Microsoft Entra ID P1/P2 tenant.*
-**Global Reader, Application Administrator or Cloud Application Administrator.*
+
+*\**Global Reader, Application Administrator or Cloud Application Administrator.*
 
 ## Report
 
