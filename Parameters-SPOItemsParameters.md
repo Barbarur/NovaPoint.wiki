@@ -29,6 +29,10 @@ Sample \#3 Folder is on a list and Url is: <span>https://domain.sharepoint.com/s
 The *library relative path of the folder* would be:
     ***/FolderName***
 
+Sample \#4 The folder has the same name as the library holding it, and its Url is: <span>https://domain.sharepoint.com/sites/SiteName/Documents/Documents/Subfolder</span>
+The *library relative path of the folder* would be:
+    ***/Documents/Subfolder***
+
 The site, the subsite and the name of the library or list are never part of the path. Only the folders inside the library or list are.
 
 #### Wildcards
