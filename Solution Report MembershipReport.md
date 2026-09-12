@@ -12,6 +12,21 @@ Run the solution with an account with at least *SharePoint Admin* and *Azure AD*
 
 ## Parameters
 
+##### Membership filter
+
+| Parameter | Type | Definition |
+| :-- | :-: | :-- |
+| Owners | *Optional* | Owners of the Microsoft 365 group connected to the site. Selected by default. |
+| Members | *Optional* | Members of the Microsoft 365 group connected to the site. |
+| Site Admins | *Optional* | Site Collection Administrators of the site. Selected by default. |
+| Site Owners | *Optional* | Users of the site's default *Owners* SharePoint group. |
+| Site Members | *Optional* | Users of the site's default *Members* SharePoint group. |
+| Site Visitors | *Optional* | Users of the site's default *Visitors* SharePoint group. |
+
+*Owners*, *Members* and *Site Admins* only apply to site collections. *Owners* and *Members* additionally require the site to be connected to a Microsoft 365 group, so they return nothing for OneDrive or for sites with no group.
+
+A subsite is reported only for *Site Owners*, *Site Members* and *Site Visitors*, and only when it has unique permissions; otherwise it is reported as *Inherits Site Membership*.
+
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 

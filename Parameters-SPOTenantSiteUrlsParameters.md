@@ -15,5 +15,6 @@
 | Site URL | *Required* | Site URL of the single site to include on the solution. |
 | List of Sites | **Required<br> Choice** | The *Solution* will apply to a specific number of sites. A single text file with the list of all sites URLs that wants to be included in the _Solution_. |
 | File with the list of sites | *Optional* | A single text file with the list of all sites URLs. |
-| Include Subsites | *Optional* | Includes all subsites and their children. |
+| Include Subsites | *Optional* | Includes all subsites and their children.<br>Not available on every *Solution*. |
+
 Please note that you might get sites which are not visible from SharePoint Admin Center. Microsoft has documented Site Collections are not visible based on their template; [Manage sites in the SharePoint admin center](https://learn.microsoft.com/en-us/sharepoint/manage-sites-in-new-admin-center)

@@ -27,14 +27,17 @@ This report will provide the information for each Shortcut in OneDrive.
 
 ## Parameters
 
+- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 - [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
 - [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters)
 
 ## How this Solution works
 
 1. Collects the required **Sites**.
-2. Collects the required **Items/Files** inside the recycle bin.
-3. **Records** the information for each Item/File in a **CSV** file.
+2. Add account as Site Collection Admin if required.
+3. Collects the required **Items/Files** from the *Documents* library of each OneDrive.
+4. Remove account as Site Collection Admin if required.
+5. **Records** the information for each Item/File in a **CSV** file.
 
 <br>
 

@@ -16,9 +16,12 @@ Deletes all the Sharing Links from the target sites.
 
 ## Parameters
 
-##### [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode)
+##### [Sharing links filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SpoSharingLinksFilter)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+
+> [!WARNING]
+> This *Solution* has no [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode). Every link matching the filter is deleted as soon as the *Solution* runs. Use the [Sharing Links report](https://github.com/Barbarur/NovaPoint/wiki/Solution-Report-SharingLinksReport) with the same filter first to review what would be removed.
 
 ## How this Solution works
 

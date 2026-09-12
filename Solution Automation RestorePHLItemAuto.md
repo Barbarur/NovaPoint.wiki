@@ -22,7 +22,7 @@ Metadata from columns won't be copied at this time. Only the file.
 | :-- | :-: | :-- |
 | Original location | **Required<br> Choice** | Files will be restored on their original location. Folders will be created if needed. |
 | Target location | **Required<br> Choice** | If needed the restoration to take place on a specific folder instead of the original location. |
-| Number of versions to keep | *Optional*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored. |
+| Target location path | *Required*\* | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) of the target location where files should be restored.<br>*Required when choosing Target location, and only supported when the [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters) targets a single site.* |
 ##### [Preservation Hold Library items](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOPreservationHoldLibraryParameters)
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)

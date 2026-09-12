@@ -34,9 +34,15 @@ This report will provide the information for each Item and File.
 
 ## Parameters
 
-- [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
-- [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
-- [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
+##### Additional information to include
+
+| Parameter | Type | Definition |
+| :-- | :-: | :-- |
+| Include list size | *Optional* | Fills the `TotalSizeGb` column with the total size of the library or list, including all versions. It requires an extra call per library or list, so it makes the report slower on tenants with many of them. Left unselected, the column is empty. |
+
+##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
+##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
+##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
 
 ## How this Solution works
 

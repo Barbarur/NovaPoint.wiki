@@ -42,7 +42,8 @@
 | Major version limit | *Required*\* | Number of major versioning to keep.<br>*Required if choosing Manual Limit.* |
 ##### [Site Collection Admin](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOAdminAccessParameters)
 ##### [Site filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOTenantSiteUrlsParameters)
-##### [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters)
+
+This *Solution* has no separate [Library and List filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOListsParameters). Which libraries and lists are targeted is decided by the *All Existing List* / *Single Library* and *Single List* options above.
 
 
 ## How this Solution works
