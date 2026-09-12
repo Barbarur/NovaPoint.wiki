@@ -16,17 +16,20 @@ It generates a report of SharePoint Sites.
 
 ## Report
 
-| Column Title | Site Collection<br>Basic | Subsite Basic | Optional |
+*Basic* columns are always filled. *Optional* ones are filled only when the matching *Site Details filter* option is selected, see *Parameters*.
+
+| Column Title | Site Collection<br>Basic | Subsite<br>Basic | Optional |
 | :-- | :-: | :-: | :-: |
 | SiteTitle | x | x |  |
 | SiteUrl | x | x |  |
-| GroupID | x | x |  |
+| SiteId | x | x |  |
+| GroupId | x |  |  |
 | SiteTemplate | x | x |  |
 | IsSubsite | x | x |  |
-| ConnectedtoTeams |  |  |  |
-| TeamsChannel |  |  |  |
+| ConnectedToTeams | x |  |  |
+| TeamsChannel | x |  |  |
 | StorageQuotaGB | x |  |  |
-| StorageUsedGB | x |  |  |
+| StorageUsedGB | x | x |  |
 | StorageWarningPercentageLevel | x |  |  |
 | LastContentModifiedDate | x | x |  |
 | LockState | x |  |  |
@@ -36,7 +39,11 @@ It generates a report of SharePoint Sites.
 | Classification |  |  | x |
 | SharingLinks |  |  | x |
 | Privacy |  |  | x |
-| Remarks | x | x | x |
+| Remarks | x | x |  |
+
+A subsite has no Microsoft 365 group, no Teams connection, no storage quota of its own and no lock state, so those columns are left empty for it.
+
+`TeamsChannel`, `HubSiteId` and `ParentHubSiteId` hold `NA` when they don't apply, rather than being empty.
 
 ## Parameters
 

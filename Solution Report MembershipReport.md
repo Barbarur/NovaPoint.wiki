@@ -10,6 +10,23 @@ This report will provide the list of users inside each of the Membership groups 
 
 Run the solution with an account with at least *SharePoint Admin* and *Azure AD* role.
 
+## Report
+
+One row per site and membership group selected on the *Membership filter*.
+
+| Column Title | Description |
+| :--- | :--- |
+| SiteTitle | Name of the site. |
+| SiteUrl | URL of the site. |
+| SiteTemplate | Template of the site. |
+| IsSubsite | Whether the row is a subsite. |
+| Membership | Which group this row reports: *Site Admins*, *Owners*, *Members*, *Site Owners*, *Site Members* or *Site Visitors*. |
+| AccountType | Whether the members are Users, a Security Group or a [Directory Role](https://github.com/Barbarur/NovaPoint/wiki/Definitions#directory-role). |
+| Users | Users of that membership group. |
+| Remarks | Any additional information for extended clarification or errors. |
+
+A site with no default *Owners*, *Members* or *Visitors* group — common on classic sites — is reported as *No group associated* instead of as an error. A subsite inheriting its permissions is reported as *Inherits Site Membership*.
+
 ## Parameters
 
 ##### Membership filter
