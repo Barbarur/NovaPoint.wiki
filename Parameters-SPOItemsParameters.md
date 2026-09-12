@@ -66,4 +66,4 @@ Write spaces as spaces. The address bar shows them encoded as `%20`, but the *So
 
 If the path cannot be found, the *Solution* reports it on the log and collects no items from that library or list, so an empty report with that message means the path is wrong and not that the folder is empty.
 
-Paths written for previous versions, which started with the name of the library or list as it appears on the address bar, i.e. *`/Shared Documents/FolderName/Subfolder`*, are still accepted.
+The path is always relative to the root of the library or list, as described above; paths started with the name of the library or list as it appears on the address bar are no accepted.
