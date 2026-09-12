@@ -2,6 +2,9 @@
 
 **Solution Code**: *GetDirectoryRegApplication*
 
+> [!NOTE]
+> This *Solution* is not yet available from the NovaPoint app — its form has still to be built, and this page documents it ahead of that. It will become reachable from the app in a future release.
+
 ## Description
 
 This report lists the App Registrations in your Entra ID tenant, including their

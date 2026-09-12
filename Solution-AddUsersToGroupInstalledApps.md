@@ -2,6 +2,9 @@
 
 **Solution Code**: *AddUsersToGroupInstalledApps*
 
+> [!NOTE]
+> This *Solution* is not yet available from the NovaPoint app — its form has still to be built, and this page documents it ahead of that. It will become reachable from the app in a future release.
+
 ## Description
 
 This *Solution* reads the app inventory discovered by Microsoft Intune and, for every
