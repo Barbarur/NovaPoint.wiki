@@ -18,7 +18,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 | Parameter | Type | Description |
 | :-- | :-: | :-- |
 | Site Url | **Required<br>choice** | Site where the source files are located. |
-| Document Library Title | **Required** | Document library where the source files are located. |
+| Document Library Title | **Required** | Document library where the source files are located, written exactly as its title shows in SharePoint (not its URL).<br>Be aware this is case sensitive. |
 | [Files and Items filter](https://github.com/Barbarur/NovaPoint/wiki/Parameters-SPOItemsParameters) | *Optional* | Selects which source files will be copied. It could be all files in the document library or only some of them.<br><br>Wildcards are not supported on the *Library relative path of the folder*. The path of every file at the destination is built by replacing the source folder, so it has to target a single one. |
 ##### Action
 
@@ -30,7 +30,7 @@ Run the solution with an account with at least *SharePoint Admin* role.
 | Parameter | Type | Description |
 | :-- | :-: | :-- |
 | Site Url | **Required<br> Choice** | Destination site where the sites will be copied. |
-| Document Library Title | **Required** | Name of the library where the files will be copied. |
+| Document Library Title | **Required** | Name of the library where the files will be copied, written exactly as its title shows in SharePoint (not its URL).<br>Be aware this is case sensitive. |
 | [Server relative path](https://github.com/Barbarur/NovaPoint/wiki/Definitions#server-relative-url) | *Optional* | You can specify a folder in the document library where the files will be copied.
 | Create the destination folder if it does not exist | *Optional* | If the folder specified above does not exist, the *Solution* will create it, including any missing parent folder. If not selected, the *Solution* will fail when the folder is missing. No folder is created when running in [Report Mode](https://github.com/Barbarur/NovaPoint/wiki/Definitions#report-mode). |
 
